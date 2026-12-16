@@ -1,19 +1,19 @@
 # 候选池报告
 
-北京时间: 2026-12-16 13:55
+北京时间: 2026-12-16 16:31
 
-候选 8000（上次池 529）→ 存活 1106 → 入池 564
-各国入池数量：SG 84，JP 72，TW 17，US 149，HK 51，GB 55，DE 85，WILD 51
+候选 8000（上次池 564）→ 存活 1128 → 入池 563
+各国入池数量：SG 80，JP 69，TW 17，US 149，HK 55，GB 57，DE 96，WILD 40
 
 > 这里只做存活检测和国家归类。可用性、速度、AI/YouTube/GitHub 连通都由路由器在苏州线路上实测。
 
 ## 来源
-- peasoft/NoMoreWalls:list.txt：解析 365，新增 286 
-- mahdibland/V2RayAggregator:sub_merge.txt：解析 4351，新增 3948 
-- barry-far/V2ray-Config:All_Configs_Sub.txt：解析 7722，新增 3152 
-- ermaozi/get_subscribe:v2ray.txt：解析 413，新增 37 
+- peasoft/NoMoreWalls:list.txt：解析 365，新增 282 
+- mahdibland/V2RayAggregator:sub_merge.txt：解析 4351，新增 3950 
+- barry-far/V2ray-Config:All_Configs_Sub.txt：解析 7883，新增 3169 
+- ermaozi/get_subscribe:v2ray.txt：解析 413，新增 17 
 - chengaopan/AutoMergePublicNodes:list.txt：解析 365，新增 0 
-- MatinGhanbari/v2ray-configs:all_sub.txt：解析 3852，新增 1614 
+- MatinGhanbari/v2ray-configs:all_sub.txt：解析 3852，新增 1612 
 - Delta-Kronecker/V2ray-Config:sg.txt：解析 0，新增 0 ❌HTTP Error 404: Not Found
 - Delta-Kronecker/V2ray-Config:jp.txt：解析 0，新增 0 ❌HTTP Error 404: Not Found
 - Delta-Kronecker/V2ray-Config:tw.txt：解析 0，新增 0 ❌HTTP Error 404: Not Found
@@ -22,14 +22,14 @@
 - Delta-Kronecker/V2ray-Config:gb.txt：解析 0，新增 0 ❌HTTP Error 404: Not Found
 - Delta-Kronecker/V2ray-Config:de.txt：解析 0，新增 0 ❌HTTP Error 404: Not Found
 - Delta-Kronecker/V2ray-Config:all_configs.txt：解析 0，新增 0 ❌HTTP Error 404: Not Found
-- Au1rxx/free-vpn-subscriptions:v2ray-base64-SG.txt：解析 250，新增 24 
-- Au1rxx/free-vpn-subscriptions:v2ray-base64-JP.txt：解析 133，新增 14 
-- Au1rxx/free-vpn-subscriptions:v2ray-base64-TW.txt：解析 23，新增 0 
-- Au1rxx/free-vpn-subscriptions:v2ray-base64-HK.txt：解析 95，新增 4 
+- Au1rxx/free-vpn-subscriptions:v2ray-base64-SG.txt：解析 264，新增 24 
+- Au1rxx/free-vpn-subscriptions:v2ray-base64-JP.txt：解析 142，新增 21 
+- Au1rxx/free-vpn-subscriptions:v2ray-base64-TW.txt：解析 19，新增 0 
+- Au1rxx/free-vpn-subscriptions:v2ray-base64-HK.txt：解析 112，新增 6 
 - Danialsamadi/v2go:SG.txt：解析 21，新增 5 
-- Danialsamadi/v2go:JP.txt：解析 96，新增 10 
-- Danialsamadi/v2go:TW.txt：解析 1，新增 0 
+- Danialsamadi/v2go:JP.txt：解析 96，新增 7 
+- Danialsamadi/v2go:TW.txt：解析 1，新增 1 
 - Danialsamadi/v2go:HK.txt：解析 8，新增 0 
-- Danialsamadi/v2go:US.txt：解析 162，新增 37 
-- Danialsamadi/v2go:GB.txt：解析 44，新增 8 
-- Danialsamadi/v2go:DE.txt：解析 63，新增 4 
+- Danialsamadi/v2go:US.txt：解析 162，新增 30 
+- Danialsamadi/v2go:GB.txt：解析 44，新增 3 
+- Danialsamadi/v2go:DE.txt：解析 63，新增 2 
