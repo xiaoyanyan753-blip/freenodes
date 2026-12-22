@@ -1,15 +1,11 @@
 proxies:
 - name: SG-001
-  type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 68.183.227.4
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: SG-002
   type: trojan
   server: 45.135.228.80
@@ -20,69 +16,12 @@ proxies:
   sni: faithful-lemming.otter826.click
 - name: SG-003
   type: ss
-  server: 149.88.107.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: SG-004
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: SG-005
-  type: ss
-  server: 68.183.235.240
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: SG-006
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: SG-007
-  type: ss
-  server: 149.88.106.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: SG-008
-  type: ss
-  server: 68.183.227.4
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: SG-009
-  type: ss
   server: 68.183.235.122
   port: 8080
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
-- name: SG-010
-  type: vless
-  server: 103.106.229.177
-  port: 21002
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: d9a6b52e98121db2
-- name: SG-011
+- name: SG-004
   type: vless
   server: 103.106.229.177
   port: 21001
@@ -95,85 +34,14 @@ proxies:
   reality-opts:
     public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
     short-id: a51c3ccb2320024a
-- name: SG-012
-  type: hysteria2
-  server: 66.42.62.253
-  port: 443
-  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  obfs: salamander
-  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
-- name: SG-013
+- name: SG-005
   type: ss
   server: 149.88.106.74
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: SG-014
-  type: vless
-  server: 103.106.229.177
-  port: 21003
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: f3602a3a1cf928b7
-- name: SG-015
-  type: hysteria2
-  server: 18.143.172.78
-  port: 443
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  skip-cert-verify: true
-  sni: vpn-sg-001.fastervpn.world
-- name: SG-016
-  type: hysteria2
-  server: 13.212.58.68
-  port: 443
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  skip-cert-verify: true
-  sni: vpn-sg-001.fastervpn.world
-- name: SG-017
-  type: ss
-  server: 129.150.59.74
-  port: 14384
-  cipher: 2022-blake3-aes-256-gcm
-  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
-  udp: true
-- name: SG-018
-  type: vless
-  server: sg.075661.xyz
-  port: 47776
-  uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: yahoo.com
-  reality-opts:
-    public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
-    short-id: d819a4be9016
-  flow: xtls-rprx-vision
-- name: SG-019
-  type: hysteria2
-  server: 138.2.73.238
-  port: 50160
-  password: f87376e17da040ed04c9665ce8972930
-  skip-cert-verify: true
-  sni: 'off'
-- name: SG-020
-  type: hysteria2
-  server: 13.212.215.138
-  port: 443
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  skip-cert-verify: true
-  sni: vpn-sg-001.fastervpn.world
-- name: SG-021
+- name: SG-006
   type: vless
   server: 66.90.116.78
   port: 443
@@ -187,7 +55,100 @@ proxies:
     public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
     short-id: e148f71a25c7f167
   flow: xtls-rprx-vision
-- name: SG-022
+- name: SG-007
+  type: ss
+  server: 149.88.106.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: SG-008
+  type: ss
+  server: 68.183.235.240
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: SG-009
+  type: vless
+  server: 172.104.58.226
+  port: 443
+  uuid: b57c4221-a838-408c-8ca6-2e7ca1329ae1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: freenettunneling.sahanwickraramasinghe.tech
+- name: SG-010
+  type: vmess
+  server: 149.88.107.51
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: SG-011
+  type: vmess
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: SG-012
+  type: vless
+  server: 103.106.229.177
+  port: 21003
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: f3602a3a1cf928b7
+- name: SG-013
+  type: hysteria2
+  server: 66.42.62.253
+  port: 443
+  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  obfs: salamander
+  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
+- name: SG-014
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: SG-015
+  type: ss
+  server: 149.88.107.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: SG-016
+  type: vless
+  server: 103.106.229.177
+  port: 21002
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: d9a6b52e98121db2
+- name: SG-017
   type: vless
   server: 66.90.116.135
   port: 443
@@ -201,28 +162,7 @@ proxies:
     public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
     short-id: 3694f3a8e358a29d
   flow: xtls-rprx-vision
-- name: SG-023
-  type: vless
-  server: 163.128.98.104
-  port: 443
-  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.apple.com
-  reality-opts:
-    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
-    short-id: 147ee475565ba91c
-  flow: xtls-rprx-vision
-- name: SG-024
-  type: hysteria2
-  server: 66.90.116.144
-  port: 443
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  skip-cert-verify: true
-  sni: app.streamru30.net
-- name: SG-025
+- name: SG-018
   type: vless
   server: 163.128.99.186
   port: 443
@@ -236,7 +176,56 @@ proxies:
     public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
     short-id: 52cec7b7cc6880ad
   flow: xtls-rprx-vision
-- name: SG-026
+- name: SG-019
+  type: ss
+  server: 129.150.59.74
+  port: 14384
+  cipher: 2022-blake3-aes-256-gcm
+  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
+  udp: true
+- name: SG-020
+  type: hysteria2
+  server: 66.90.116.144
+  port: 443
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  skip-cert-verify: true
+  sni: app.streamru30.net
+- name: SG-021
+  type: vless
+  server: sg.075661.xyz
+  port: 47776
+  uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: yahoo.com
+  reality-opts:
+    public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
+    short-id: d819a4be9016
+  flow: xtls-rprx-vision
+- name: SG-022
+  type: vless
+  server: 163.128.98.104
+  port: 443
+  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.apple.com
+  reality-opts:
+    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
+    short-id: 147ee475565ba91c
+  flow: xtls-rprx-vision
+- name: SG-023
+  type: hysteria2
+  server: 138.2.73.238
+  port: 50160
+  password: f87376e17da040ed04c9665ce8972930
+  skip-cert-verify: true
+  sni: 'off'
+- name: SG-024
   type: trojan
   server: 34.142.148.208
   port: 443
@@ -244,21 +233,21 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: sg.ctt25.uk
-- name: SG-027
+- name: SG-025
   type: hysteria2
   server: zaobasg.890718.xyz
   port: 16435
   password: dca14e9f-0501-4b65-b740-b801c09fd80c
   skip-cert-verify: true
   sni: zaobasg.890718.xyz%2csg
-- name: SG-028
+- name: SG-026
   type: ss
   server: 188.239.9.91
   port: 443
   cipher: none
   password: 59fc5f8c-5697-4eb8-acf2-8ae363f203a2
   udp: true
-- name: SG-029
+- name: SG-027
   type: trojan
   server: 43.174.246.41
   port: 443
@@ -266,7 +255,7 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: sk.ylka.dpdns.org
-- name: SG-030
+- name: SG-028
   type: trojan
   server: 43.174.247.41
   port: 443
@@ -274,88 +263,53 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: sk.ylka.dpdns.org
-- name: SG-031
-  type: vless
-  server: 172.104.58.226
+- name: SG-029
+  type: trojan
+  server: 18.140.67.76
   port: 443
-  uuid: b57c4221-a838-408c-8ca6-2e7ca1329ae1
+  password: iyinglong
   udp: true
-  tls: true
   skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: freenettunneling.sahanwickraramasinghe.tech
+- name: SG-030
+  type: trojan
+  server: 13.212.151.64
+  port: 443
+  password: NQ26071394
+  udp: true
+  skip-cert-verify: true
+  sni: able-dane.rooster465.autos
+- name: SG-031
+  type: trojan
+  server: 81.28.13.103
+  port: 443
+  password: FC60532879
+  udp: true
+  skip-cert-verify: true
 - name: SG-032
   type: trojan
-  server: 146.190.86.235
+  server: 18.143.76.130
   port: 443
-  password: FnF2E0fmnd
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
   udp: true
   skip-cert-verify: true
-  sni: dl-media.viber.com
+  sni: hhcm.hhxaf.cc.cd
 - name: SG-033
   type: trojan
-  server: 152.42.162.175
+  server: 13.229.1.82
   port: 443
-  password: MwDUxmFOAo
+  password: 8aab51da-6b67-4bd2-b6e6-5ab3008cf53e
   udp: true
   skip-cert-verify: true
-  sni: aka.ms
+  sni: jp.iamnotagoodman.com
 - name: SG-034
   type: trojan
-  server: 81.28.13.180
+  server: 91.192.81.167
   port: 443
-  password: UX82473651
+  password: c25c4610-489e-11f0-bd10-1239d0255272
   udp: true
   skip-cert-verify: true
-  sni: precise-bream.otter826.click
+  sni: sg4.6n6.net
 - name: SG-035
-  type: trojan
-  server: 91.243.81.119
-  port: 443
-  password: UX82473651
-  udp: true
-  skip-cert-verify: true
-  sni: keen-mammal.otter826.click
-- name: SG-036
-  type: trojan
-  server: 146.190.84.34
-  port: 443
-  password: GToK9gzuwh
-  udp: true
-  skip-cert-verify: true
-  sni: aka.ms
-- name: SG-037
-  type: trojan
-  server: 139.162.49.215
-  port: 443
-  password: b3965d2d-3b82-45cc-927b-1336aca3f3fe
-  udp: true
-  skip-cert-verify: true
-  sni: 139.162.49.215
-- name: SG-038
-  type: trojan
-  server: 139.162.35.118
-  port: 443
-  password: 6a5d8ead-477a-4bc8-99ce-d9532a3ec5f1
-  udp: true
-  skip-cert-verify: true
-  sni: sg-full.privateip.net
-- name: SG-039
-  type: trojan
-  server: pleased-sawfly.rooster465.autos
-  port: 443
-  password: IQ68037294
-  udp: true
-  skip-cert-verify: true
-- name: SG-040
-  type: trojan
-  server: pleased-sawfly.rooster465.autos
-  port: 443
-  password: JT80563429
-  udp: true
-  skip-cert-verify: true
-  sni: pleased-sawfly.rooster465.autos
-- name: SG-041
   type: trojan
   server: 167.71.209.134
   port: 443
@@ -363,7 +317,61 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: aka.ms
+- name: SG-036
+  type: trojan
+  server: 170.187.231.189
+  port: 443
+  password: 6cb6f769-b28e-4f7f-a593-8c0b0a161992
+  udp: true
+  skip-cert-verify: true
+- name: SG-037
+  type: trojan
+  server: 139.162.36.248
+  port: 443
+  password: d6369144-4fb6-43e5-b9ca-255abf37607d
+  udp: true
+  skip-cert-verify: true
+- name: SG-038
+  type: trojan
+  server: 139.162.49.215
+  port: 443
+  password: b3965d2d-3b82-45cc-927b-1336aca3f3fe
+  udp: true
+  skip-cert-verify: true
+  sni: 139.162.49.215
+- name: SG-039
+  type: trojan
+  server: 56.10.68.149
+  port: 443
+  password: FH72359861
+  udp: true
+  skip-cert-verify: true
+  sni: square-guinea.rooster465.autos
+- name: SG-040
+  type: trojan
+  server: 146.190.86.235
+  port: 443
+  password: FnF2E0fmnd
+  udp: true
+  skip-cert-verify: true
+  sni: dl-media.viber.com
+- name: SG-041
+  type: trojan
+  server: 3.0.196.225
+  port: 443
+  password: 243eab52-9ac1-405c-887c-eb112c0985b8
+  udp: true
+  skip-cert-verify: true
+  sni: sg02.trojanyyds.xyz
 - name: SG-042
+  type: trojan
+  server: pleased-sawfly.rooster465.autos
+  port: 443
+  password: FH72359861
+  udp: true
+  skip-cert-verify: true
+  sni: pleased-sawfly.rooster465.autos
+- name: SG-043
   type: trojan
   server: 188.166.189.168
   port: 443
@@ -371,13 +379,6 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: aka.ms
-- name: SG-043
-  type: trojan
-  server: 43.160.197.160
-  port: 443
-  password: 38f169d6-d202-4b1b-8db8-e6eb1648f5cf
-  udp: true
-  skip-cert-verify: true
 - name: SG-044
   type: trojan
   server: 139.162.61.193
@@ -387,138 +388,6 @@ proxies:
   skip-cert-verify: true
   sni: w13.udpgw.com
 - name: SG-045
-  type: trojan
-  server: pleased-sawfly.rooster465.autos
-  port: 443
-  password: PQ05174892
-  udp: true
-  skip-cert-verify: true
-  sni: pleased-sawfly.rooster465.autos
-- name: SG-046
-  type: trojan
-  server: 81.28.13.103
-  port: 443
-  password: FC60532879
-  udp: true
-  skip-cert-verify: true
-- name: SG-047
-  type: trojan
-  server: 81.28.13.92
-  port: 443
-  password: IQ68037294
-  udp: true
-  skip-cert-verify: true
-- name: SG-048
-  type: trojan
-  server: 3.0.196.225
-  port: 443
-  password: 243eab52-9ac1-405c-887c-eb112c0985b8
-  udp: true
-  skip-cert-verify: true
-  sni: sg02.trojanyyds.xyz
-- name: SG-049
-  type: trojan
-  server: 170.187.231.189
-  port: 443
-  password: 6cb6f769-b28e-4f7f-a593-8c0b0a161992
-  udp: true
-  skip-cert-verify: true
-- name: SG-050
-  type: trojan
-  server: 13.229.1.82
-  port: 443
-  password: 8aab51da-6b67-4bd2-b6e6-5ab3008cf53e
-  udp: true
-  skip-cert-verify: true
-  sni: jp.iamnotagoodman.com
-- name: SG-051
-  type: trojan
-  server: 18.140.67.76
-  port: 443
-  password: iyinglong
-  udp: true
-  skip-cert-verify: true
-- name: SG-052
-  type: trojan
-  server: 91.192.81.167
-  port: 443
-  password: c623a730-48a2-11f0-b6c7-1239d0255272
-  udp: true
-  skip-cert-verify: true
-  sni: sg4.6n6.net
-- name: SG-053
-  type: trojan
-  server: 13.212.151.64
-  port: 443
-  password: NQ26071394
-  udp: true
-  skip-cert-verify: true
-  sni: able-dane.rooster465.autos
-- name: SG-054
-  type: trojan
-  server: 18.143.76.130
-  port: 443
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
-  udp: true
-  skip-cert-verify: true
-  sni: hhcm.hhxaf.cc.cd
-- name: SG-055
-  type: trojan
-  server: 56.10.68.149
-  port: 443
-  password: FH72359861
-  udp: true
-  skip-cert-verify: true
-  sni: square-guinea.rooster465.autos
-- name: SG-056
-  type: trojan
-  server: 91.192.81.167
-  port: 443
-  password: c25c4610-489e-11f0-bd10-1239d0255272
-  udp: true
-  skip-cert-verify: true
-  sni: sg4.6n6.net
-- name: SG-057
-  type: trojan
-  server: 139.162.36.248
-  port: 443
-  password: d6369144-4fb6-43e5-b9ca-255abf37607d
-  udp: true
-  skip-cert-verify: true
-- name: SG-058
-  type: trojan
-  server: 91.192.81.167
-  port: 443
-  password: 16132fb0-4945-11f0-a95e-1239d0255272
-  udp: true
-  skip-cert-verify: true
-  sni: sg4.6n6.net
-- name: SG-059
-  type: vless
-  server: 178.83.114.115
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: SG-060
-  type: vmess
-  server: 178.83.114.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: SG-061
   type: vless
   server: 178.83.114.25
   port: 52014
@@ -532,7 +401,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: SG-062
+- name: SG-046
   type: vmess
   server: 178.83.114.15
   port: 11371
@@ -543,52 +412,75 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: SG-063
+- name: SG-047
   type: trojan
-  server: 3.1.116.161
-  port: 2053
-  password: Aimer
+  server: 139.162.35.118
+  port: 443
+  password: 6a5d8ead-477a-4bc8-99ce-d9532a3ec5f1
   udp: true
   skip-cert-verify: true
-  sni: epmo.ambercc.filegear-sg.me
-- name: SG-064
+  sni: sg-full.privateip.net
+- name: SG-048
+  type: trojan
+  server: 146.190.84.34
+  port: 443
+  password: GToK9gzuwh
+  udp: true
+  skip-cert-verify: true
+  sni: aka.ms
+- name: SG-049
+  type: trojan
+  server: pleased-sawfly.rooster465.autos
+  port: 443
+  password: WG39087154
+  udp: true
+  skip-cert-verify: true
+  sni: pleased-sawfly.rooster465.autos
+- name: SG-050
+  type: vless
+  server: 178.83.114.115
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: SG-051
+  type: trojan
+  server: 81.28.13.92
+  port: 443
+  password: IQ68037294
+  udp: true
+  skip-cert-verify: true
+- name: SG-052
+  type: trojan
+  server: 152.42.162.175
+  port: 443
+  password: MwDUxmFOAo
+  udp: true
+  skip-cert-verify: true
+  sni: aka.ms
+- name: SG-053
+  type: trojan
+  server: 43.160.197.160
+  port: 443
+  password: 38f169d6-d202-4b1b-8db8-e6eb1648f5cf
+  udp: true
+  skip-cert-verify: true
+- name: SG-054
   type: trojan
   server: 91.192.81.167
-  port: 443
-  password: df1f7e80-48a2-11f0-8b4b-1239d0255272
-  udp: true
-  skip-cert-verify: true
-  sni: sg4.6n6.net
-- name: SG-065
-  type: trojan
-  server: sg4.6n6.net
-  port: 443
-  password: c623a730-48a2-11f0-b6c7-1239d0255272
-  udp: true
-  skip-cert-verify: true
-- name: SG-066
-  type: trojan
-  server: 194.233.88.109
-  port: 443
-  password: '123456'
-  udp: true
-  skip-cert-verify: true
-  sni: 194.233.88.109
-- name: SG-067
-  type: trojan
-  server: sg4.6n6.net
   port: 443
   password: 16132fb0-4945-11f0-a95e-1239d0255272
   udp: true
   skip-cert-verify: true
-- name: SG-068
-  type: trojan
-  server: sg4.6n6.net
-  port: 443
-  password: c25c4610-489e-11f0-bd10-1239d0255272
-  udp: true
-  skip-cert-verify: true
-- name: SG-069
+  sni: sg4.6n6.net
+- name: SG-055
   type: vless
   server: 178.83.114.52
   port: 52014
@@ -602,51 +494,154 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: SG-070
+- name: SG-056
   type: trojan
-  server: sg4.6n6.net
+  server: 81.28.13.180
+  port: 443
+  password: UX82473651
+  udp: true
+  skip-cert-verify: true
+  sni: precise-bream.otter826.click
+- name: SG-057
+  type: trojan
+  server: 91.192.81.167
+  port: 443
+  password: c623a730-48a2-11f0-b6c7-1239d0255272
+  udp: true
+  skip-cert-verify: true
+  sni: sg4.6n6.net
+- name: SG-058
+  type: trojan
+  server: 91.192.81.167
   port: 443
   password: df1f7e80-48a2-11f0-8b4b-1239d0255272
   udp: true
   skip-cert-verify: true
-- name: SG-071
+  sni: sg4.6n6.net
+- name: SG-059
+  type: trojan
+  server: 3.1.116.161
+  port: 2053
+  password: Aimer
+  udp: true
+  skip-cert-verify: true
+  sni: epmo.ambercc.filegear-sg.me
+- name: SG-060
+  type: trojan
+  server: 91.243.81.119
+  port: 443
+  password: UX82473651
+  udp: true
+  skip-cert-verify: true
+  sni: keen-mammal.otter826.click
+- name: SG-061
+  type: trojan
+  server: pleased-sawfly.rooster465.autos
+  port: 443
+  password: PQ05174892
+  udp: true
+  skip-cert-verify: true
+  sni: pleased-sawfly.rooster465.autos
+- name: SG-062
+  type: vmess
+  server: 178.83.114.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: SG-063
+  type: trojan
+  server: pleased-sawfly.rooster465.autos
+  port: 443
+  password: JT80563429
+  udp: true
+  skip-cert-verify: true
+  sni: pleased-sawfly.rooster465.autos
+- name: SG-064
+  type: trojan
+  server: 194.233.88.109
+  port: 443
+  password: '123456'
+  udp: true
+  skip-cert-verify: true
+  sni: 194.233.88.109
+- name: SG-065
   type: trojan
   server: happy-mutt.rooster465.autos
   port: 443
   password: ND91608427
   udp: true
   skip-cert-verify: true
-- name: SG-072
+- name: SG-066
+  type: trojan
+  server: pleased-sawfly.rooster465.autos
+  port: 443
+  password: IQ68037294
+  udp: true
+  skip-cert-verify: true
+- name: SG-067
   type: trojan
   server: w13.udpgw.com
   port: 443
   password: 16877c70-e7b8-11ec-99f2-1239d0255272
   udp: true
   skip-cert-verify: true
-- name: SG-073
+- name: SG-068
   type: trojan
-  server: pleased-sawfly.rooster465.autos
+  server: sg4.6n6.net
   port: 443
-  password: WG39087154
+  password: df1f7e80-48a2-11f0-8b4b-1239d0255272
   udp: true
   skip-cert-verify: true
-  sni: pleased-sawfly.rooster465.autos
-- name: SG-074
+- name: SG-069
   type: trojan
-  server: pleased-sawfly.rooster465.autos
+  server: sg4.6n6.net
   port: 443
-  password: FH72359861
+  password: c25c4610-489e-11f0-bd10-1239d0255272
   udp: true
   skip-cert-verify: true
-  sni: pleased-sawfly.rooster465.autos
-- name: SG-075
+- name: SG-070
+  type: trojan
+  server: sg4.6n6.net
+  port: 443
+  password: c623a730-48a2-11f0-b6c7-1239d0255272
+  udp: true
+  skip-cert-verify: true
+- name: SG-071
+  type: trojan
+  server: sg4.6n6.net
+  port: 443
+  password: 16132fb0-4945-11f0-a95e-1239d0255272
+  udp: true
+  skip-cert-verify: true
+- name: SG-072
   type: trojan
   server: sg-1.tr202604.com
   port: 443
   password: q6UYkw9nUn6MYZz8Sp
   udp: true
   skip-cert-verify: true
-- name: SG-076
+- name: SG-073
+  type: trojan
+  server: 43.134.48.62
+  port: 443
+  password: d342d31e-d016-4c25-82fe-19a892795da2
+  udp: true
+  skip-cert-verify: true
+  sni: 86sg.ljydw.top
+- name: SG-074
+  type: trojan
+  server: 43.156.253.94
+  port: 443
+  password: Aimer
+  udp: true
+  skip-cert-verify: true
+  sni: ngepx.ambercc.filegear-sg.me
+- name: SG-075
   type: trojan
   server: 43.134.48.62
   port: 443
@@ -654,6 +649,14 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: 86sg.ljydw.top
+- name: SG-076
+  type: trojan
+  server: 46.137.251.176
+  port: 443
+  password: 8aab51da-6b67-4bd2-b6e6-5ab3008cf53e
+  udp: true
+  skip-cert-verify: true
+  sni: jp.iamnotagoodman.com
 - name: SG-077
   type: trojan
   server: 146.190.90.40
@@ -664,37 +667,13 @@ proxies:
   sni: sg.hktkcloud.cloud
 - name: SG-078
   type: trojan
-  server: 43.134.48.62
-  port: 443
-  password: d342d31e-d016-4c25-82fe-19a892795da2
-  udp: true
-  skip-cert-verify: true
-  sni: 86sg.ljydw.top
-- name: SG-079
-  type: trojan
-  server: 43.156.253.94
-  port: 443
-  password: Aimer
-  udp: true
-  skip-cert-verify: true
-  sni: ngepx.ambercc.filegear-sg.me
-- name: SG-080
-  type: trojan
-  server: 46.137.251.176
-  port: 443
-  password: 8aab51da-6b67-4bd2-b6e6-5ab3008cf53e
-  udp: true
-  skip-cert-verify: true
-  sni: jp.iamnotagoodman.com
-- name: SG-081
-  type: trojan
   server: www.ddwhm.com
   port: 443
   password: blue2024
   udp: true
   skip-cert-verify: true
   sni: ta.promote.icu
-- name: SG-082
+- name: SG-079
   type: trojan
   server: www.ddwhm.com
   port: 443
@@ -702,7 +681,7 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: sk.ylka.dpdns.org
-- name: SG-083
+- name: SG-080
   type: trojan
   server: 13.229.56.205
   port: 443
@@ -710,7 +689,45 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: exciting-turtle.rooster465.autos
+- name: SG-081
+  type: vless
+  server: free.server.darknetlk.com
+  port: 443
+  uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: SG-082
+  type: vmess
+  server: 8.222.172.146
+  port: 54327
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /pages
+    headers:
+      Host: 8.222.172.146
+- name: SG-083
+  type: vmess
+  server: 195.133.135.238
+  port: 10086
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  alterId: 0
+  cipher: auto
+  udp: true
 - name: JP-001
+  type: trojan
+  server: 94.177.131.173
+  port: 443
+  password: UX82473651
+  udp: true
+  skip-cert-verify: true
+  sni: logical-kodiak.otter826.click
+- name: JP-002
   type: trojan
   server: logical-kodiak.otter826.click
   port: 443
@@ -718,7 +735,7 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: logical-kodiak.otter826.click
-- name: JP-002
+- name: JP-003
   type: vless
   server: 38.207.136.179
   port: 443
@@ -732,14 +749,6 @@ proxies:
     public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
     short-id: e60808a5876b245d
   flow: xtls-rprx-vision
-- name: JP-003
-  type: trojan
-  server: 94.177.131.173
-  port: 443
-  password: UX82473651
-  udp: true
-  skip-cert-verify: true
-  sni: logical-kodiak.otter826.click
 - name: JP-004
   type: ss
   server: 149.88.103.207
@@ -748,20 +757,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: JP-005
-  type: vless
-  server: 116.206.93.33
-  port: 443
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  servername: www.apple.com
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: 9b395e284c122848
-  flow: xtls-rprx-vision
-- name: JP-006
   type: vless
   server: 158.101.151.157
   port: 443
@@ -775,41 +770,111 @@ proxies:
     public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
     short-id: 684c7531e599dec0
   flow: xtls-rprx-vision
-- name: JP-007
-  type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 168.110.63.247
-- name: JP-008
+- name: JP-006
   type: trojan
   server: 193.123.160.109
   port: 8443
   password: F3NzMNuYnG7akU2mSlBY
   udp: true
   skip-cert-verify: true
+- name: JP-007
+  type: vless
+  server: 85.234.83.253
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: JP-008
+  type: vless
+  server: 116.206.93.33
+  port: 443
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  servername: www.apple.com
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  flow: xtls-rprx-vision
 - name: JP-009
   type: hysteria2
-  server: 8.211.175.236
-  port: 8443
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  server: 8.209.253.145
+  port: 16888
+  password: Qgzr9bt3Mk1I7JBPePZa1Q==
   skip-cert-verify: true
-  sni: off,jp,jp
+  sni: 8.209.253.145
 - name: JP-010
+  type: ss
+  server: 47.91.16.50
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP-011
   type: ss
   server: 8.216.10.204
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: JP-011
+- name: JP-012
+  type: ss
+  server: 8.216.4.158
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP-013
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers: {}
+- name: JP-014
+  type: hysteria2
+  server: 185.184.223.135
+  port: 443
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  skip-cert-verify: true
+- name: JP-015
+  type: vmess
+  server: 168.138.43.75
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 168.138.43.75
+- name: JP-016
+  type: hysteria2
+  server: 8.211.175.236
+  port: 8443
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  skip-cert-verify: true
+  sni: off,jp,jp
+- name: JP-017
+  type: vmess
+  server: 141.11.139.102
+  port: 32515
+  uuid: 081dbf5a-d8b6-40c8-96f8-3c4ca9f50442
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: JP-018
   type: vless
   server: 88.216.193.204
   port: 443
@@ -823,62 +888,27 @@ proxies:
     public-key: aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc
     short-id: cb8f5700dbc2f15f
   flow: xtls-rprx-vision
-- name: JP-012
-  type: ss
-  server: 47.91.16.50
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: JP-013
-  type: ss
-  server: 8.216.4.158
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: JP-014
-  type: hysteria2
-  server: 8.209.253.145
-  port: 16888
-  password: Qgzr9bt3Mk1I7JBPePZa1Q==
-  skip-cert-verify: true
-  sni: 8.209.253.145
-- name: JP-015
+- name: JP-019
   type: hysteria2
   server: 129.225.181.46
   port: 8443
   password: oracle_hy2_pass_2026
   skip-cert-verify: true
   sni: bing.com
-- name: JP-016
+- name: JP-020
   type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
   alterId: 0
   cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers: {}
-- name: JP-017
-  type: vless
-  server: 85.234.83.253
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-- name: JP-018
-  type: hysteria2
-  server: 185.184.223.135
-  port: 443
-  password: 9df5fd4683520f3ca1b87bf140efd3e3
-  skip-cert-verify: true
-- name: JP-019
+    path: /vless
+    headers:
+      Host: 168.110.63.247
+- name: JP-021
   type: vless
   server: 103.137.215.121
   port: 443
@@ -892,170 +922,28 @@ proxies:
     public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
     short-id: 9de0781494911ff3
   flow: xtls-rprx-vision
-- name: JP-020
-  type: ss
-  server: 161.33.38.253
-  port: 443
-  cipher: none
-  password: 14b02e2a-8930-4afb-8412-ea4a4954ca5b
-  udp: true
-- name: JP-021
+- name: JP-022
   type: ss
   server: 163.8.44.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: JP-022
+- name: JP-023
   type: ss
   server: 163.8.44.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: JP-023
-  type: trojan
-  server: giving-bird.rooster465.autos
-  port: 443
-  password: FC60532879
-  udp: true
-  skip-cert-verify: true
-  sni: giving-bird.rooster465.autos
 - name: JP-024
-  type: trojan
-  server: 18.65.190.65
+  type: ss
+  server: 161.33.38.253
   port: 443
-  password: 5c777277-17f2-4272-ae65-7bd00fa4fbaa
+  cipher: none
+  password: 14b02e2a-8930-4afb-8412-ea4a4954ca5b
   udp: true
-  skip-cert-verify: true
-  sni: wel-jp.optage.moe
 - name: JP-025
-  type: trojan
-  server: 20.89.130.227
-  port: 443
-  password: 9995cc0e-2e9d-4c80-8c81-4fdbb6322a3a
-  udp: true
-  skip-cert-verify: true
-  sni: fscus.fscloud123456789.com
-- name: JP-026
-  type: trojan
-  server: 94.177.131.199
-  port: 443
-  password: '3747000103274291200'
-  udp: true
-  skip-cert-verify: true
-  sni: open-maggot.pigeon031.one
-- name: JP-027
-  type: trojan
-  server: 20.210.234.145
-  port: 443
-  password: 7d0f1f83-0f2f-4b90-930e-de44ac233fef
-  udp: true
-  skip-cert-verify: true
-  sni: in.stablize.top
-- name: JP-028
-  type: trojan
-  server: giving-bird.rooster465.autos
-  port: 443
-  password: WG39087154
-  udp: true
-  skip-cert-verify: true
-  sni: giving-bird.rooster465.autos
-- name: JP-029
-  type: trojan
-  server: 160.16.65.99
-  port: 443
-  password: 3bcd9e33-8377-4b32-af33-217158577ff3
-  udp: true
-  skip-cert-verify: true
-  sni: kdlsupport.zendesk.com
-- name: JP-030
-  type: trojan
-  server: 45.76.51.23
-  port: 443
-  password: i99Cef
-  udp: true
-  skip-cert-verify: true
-  sni: download.windowsupdate.com
-- name: JP-031
-  type: trojan
-  server: 153.121.52.154
-  port: 443
-  password: 18844@zxcvbn
-  udp: true
-  skip-cert-verify: true
-  sni: tk-tr-4.cats22.net
-- name: JP-032
-  type: trojan
-  server: 52.195.229.14
-  port: 443
-  password: AE62539071
-  udp: true
-  skip-cert-verify: true
-- name: JP-033
-  type: trojan
-  server: 45.32.57.242
-  port: 27242
-  password: i99Cef
-  udp: true
-  skip-cert-verify: true
-  sni: download.windowsupdate.com
-- name: JP-034
-  type: trojan
-  server: 116.80.61.224
-  port: 443
-  password: BxceQaOe
-  udp: true
-  skip-cert-verify: true
-  sni: t.me%2Fripaojiedian
-- name: JP-035
-  type: trojan
-  server: 13.115.145.243
-  port: 443
-  password: PQ05174892
-  udp: true
-  skip-cert-verify: true
-  sni: smooth-cougar.rooster465.autos
-- name: JP-036
-  type: trojan
-  server: 35.77.216.3
-  port: 443
-  password: CXCu72eya8wFeRySSFpDz3CN6jBYac5OIl3q0gSl8xZOADY3EK94pxZanDA3RT
-  udp: true
-  skip-cert-verify: true
-  sni: broker.superpokemon.com
-- name: JP-037
-  type: trojan
-  server: 152.175.38.178
-  port: 2053
-  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
-  udp: true
-  skip-cert-verify: true
-  sni: official.tokyometropolis.chernigov.ua
-- name: JP-038
-  type: trojan
-  server: 207.148.95.57
-  port: 443
-  password: Tg3RnK7Xp8B1
-  udp: true
-  skip-cert-verify: true
-  sni: ash.d50f6225-23b4-3a7b-9f15-a0fb2fc16803.kailib.com
-- name: JP-039
-  type: trojan
-  server: 18.179.31.199
-  port: 443
-  password: FH72359861
-  udp: true
-  skip-cert-verify: true
-  sni: prompt-duckling.rooster465.autos
-- name: JP-040
-  type: trojan
-  server: 18.179.31.199
-  port: 443
-  password: ND91608427
-  udp: true
-  skip-cert-verify: true
-- name: JP-041
   type: trojan
   server: 31.77.29.187
   port: 443
@@ -1063,128 +951,7 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: ja.nnmm.me
-- name: JP-042
-  type: trojan
-  server: 94.177.131.199
-  port: 443
-  password: '3723507166611775488'
-  udp: true
-  skip-cert-verify: true
-  sni: smiling-marmoset.boa152.lol
-- name: JP-043
-  type: vless
-  server: 82.47.148.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: JP-044
-  type: trojan
-  server: 161.33.3.222
-  port: 443
-  password: 4c3164ee-abcf-4091-abea-d1cd4937a68d
-  udp: true
-  skip-cert-verify: true
-  sni: jy.hhllfly.kdns.fr
-- name: JP-045
-  type: trojan
-  server: 64.176.36.61
-  port: 443
-  password: 8r<[9'l6hAO#8ZQi
-  udp: true
-  skip-cert-verify: true
-  sni: 64.176.36.61
-- name: JP-046
-  type: trojan
-  server: 138.2.39.24
-  port: 443
-  password: ttfang
-  udp: true
-  skip-cert-verify: true
-  sni: ttfang.fange.me
-- name: JP-047
-  type: trojan
-  server: good-whippet.otter826.click
-  port: 443
-  password: UX82473651
-  udp: true
-  skip-cert-verify: true
-  sni: good-whippet.otter826.click
-- name: JP-048
-  type: trojan
-  server: giving-bird.rooster465.autos
-  port: 443
-  password: IQ68037294
-  udp: true
-  skip-cert-verify: true
-  sni: giving-bird.rooster465.autos
-- name: JP-049
-  type: trojan
-  server: 49.212.204.123
-  port: 443
-  password: 18844@zxcvbn
-  udp: true
-  skip-cert-verify: true
-- name: JP-050
-  type: vmess
-  server: 82.47.148.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: JP-051
-  type: trojan
-  server: v2jp.k1.ssnss.live
-  port: 44184
-  password: d050aca3-9df2-4461-90ec-92373c1d7636
-  udp: true
-  skip-cert-verify: true
-- name: JP-052
-  type: vmess
-  server: 163.8.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: JP-053
-  type: trojan
-  server: 160.251.136.55
-  port: 443
-  password: xiubaixue000
-  udp: true
-  skip-cert-verify: true
-  sni: hakuiteam.duckdns.org
-- name: JP-054
-  type: trojan
-  server: 95.214.166.76
-  port: 443
-  password: owreRY1bmquS1WcYN2
-  udp: true
-  skip-cert-verify: true
-  sni: ty-3.tr202605.com
-- name: JP-055
-  type: trojan
-  server: kuame.missionsec.us
-  port: 443
-  password: FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D
-  udp: true
-  skip-cert-verify: true
-- name: JP-056
+- name: JP-026
   type: vmess
   server: 163.8.44.8
   port: 1270
@@ -1195,7 +962,139 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: JP-057
+- name: JP-027
+  type: trojan
+  server: 18.65.190.65
+  port: 443
+  password: 5c777277-17f2-4272-ae65-7bd00fa4fbaa
+  udp: true
+  skip-cert-verify: true
+  sni: wel-jp.optage.moe
+- name: JP-028
+  type: trojan
+  server: 94.177.131.199
+  port: 443
+  password: '3747000103274291200'
+  udp: true
+  skip-cert-verify: true
+  sni: open-maggot.pigeon031.one
+- name: JP-029
+  type: trojan
+  server: 94.177.131.199
+  port: 443
+  password: '3723507166611775488'
+  udp: true
+  skip-cert-verify: true
+  sni: smiling-marmoset.boa152.lol
+- name: JP-030
+  type: trojan
+  server: 20.89.130.227
+  port: 443
+  password: 9995cc0e-2e9d-4c80-8c81-4fdbb6322a3a
+  udp: true
+  skip-cert-verify: true
+  sni: fscus.fscloud123456789.com
+- name: JP-031
+  type: vmess
+  server: 163.8.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: JP-032
+  type: trojan
+  server: 13.115.145.243
+  port: 443
+  password: PQ05174892
+  udp: true
+  skip-cert-verify: true
+  sni: smooth-cougar.rooster465.autos
+- name: JP-033
+  type: vmess
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: JP-034
+  type: trojan
+  server: 45.76.51.23
+  port: 443
+  password: i99Cef
+  udp: true
+  skip-cert-verify: true
+  sni: download.windowsupdate.com
+- name: JP-035
+  type: trojan
+  server: 52.195.229.14
+  port: 443
+  password: AE62539071
+  udp: true
+  skip-cert-verify: true
+- name: JP-036
+  type: trojan
+  server: 160.16.65.99
+  port: 443
+  password: 3bcd9e33-8377-4b32-af33-217158577ff3
+  udp: true
+  skip-cert-verify: true
+  sni: kdlsupport.zendesk.com
+- name: JP-037
+  type: trojan
+  server: 35.77.216.3
+  port: 443
+  password: CXCu72eya8wFeRySSFpDz3CN6jBYac5OIl3q0gSl8xZOADY3EK94pxZanDA3RT
+  udp: true
+  skip-cert-verify: true
+  sni: broker.superpokemon.com
+- name: JP-038
+  type: trojan
+  server: 116.80.61.224
+  port: 443
+  password: BxceQaOe
+  udp: true
+  skip-cert-verify: true
+  sni: t.me%2Fripaojiedian
+- name: JP-039
+  type: trojan
+  server: 18.179.31.199
+  port: 443
+  password: ND91608427
+  udp: true
+  skip-cert-verify: true
+- name: JP-040
+  type: trojan
+  server: giving-bird.rooster465.autos
+  port: 443
+  password: IQ68037294
+  udp: true
+  skip-cert-verify: true
+  sni: giving-bird.rooster465.autos
+- name: JP-041
+  type: trojan
+  server: 153.121.52.154
+  port: 443
+  password: 18844@zxcvbn
+  udp: true
+  skip-cert-verify: true
+  sni: tk-tr-4.cats22.net
+- name: JP-042
+  type: trojan
+  server: 45.32.57.242
+  port: 27242
+  password: i99Cef
+  udp: true
+  skip-cert-verify: true
+  sni: download.windowsupdate.com
+- name: JP-043
   type: vless
   server: 82.47.148.7
   port: 52014
@@ -1209,7 +1108,84 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: JP-058
+- name: JP-044
+  type: trojan
+  server: 20.210.234.145
+  port: 443
+  password: 7d0f1f83-0f2f-4b90-930e-de44ac233fef
+  udp: true
+  skip-cert-verify: true
+  sni: in.stablize.top
+- name: JP-045
+  type: trojan
+  server: 18.179.31.199
+  port: 443
+  password: FH72359861
+  udp: true
+  skip-cert-verify: true
+  sni: prompt-duckling.rooster465.autos
+- name: JP-046
+  type: vless
+  server: 82.47.148.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: JP-047
+  type: trojan
+  server: 152.175.38.178
+  port: 2053
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  udp: true
+  skip-cert-verify: true
+  sni: official.tokyometropolis.chernigov.ua
+- name: JP-048
+  type: trojan
+  server: 161.33.3.222
+  port: 443
+  password: 4c3164ee-abcf-4091-abea-d1cd4937a68d
+  udp: true
+  skip-cert-verify: true
+  sni: jy.hhllfly.kdns.fr
+- name: JP-049
+  type: trojan
+  server: 64.176.36.61
+  port: 443
+  password: 8r<[9'l6hAO#8ZQi
+  udp: true
+  skip-cert-verify: true
+  sni: 64.176.36.61
+- name: JP-050
+  type: trojan
+  server: 49.212.204.123
+  port: 443
+  password: 18844@zxcvbn
+  udp: true
+  skip-cert-verify: true
+- name: JP-051
+  type: trojan
+  server: giving-bird.rooster465.autos
+  port: 443
+  password: WG39087154
+  udp: true
+  skip-cert-verify: true
+  sni: giving-bird.rooster465.autos
+- name: JP-052
+  type: trojan
+  server: good-whippet.otter826.click
+  port: 443
+  password: UX82473651
+  udp: true
+  skip-cert-verify: true
+  sni: good-whippet.otter826.click
+- name: JP-053
   type: vless
   server: 82.47.148.34
   port: 52014
@@ -1223,102 +1199,46 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
+- name: JP-054
+  type: trojan
+  server: 207.148.95.57
+  port: 443
+  password: Tg3RnK7Xp8B1
+  udp: true
+  skip-cert-verify: true
+  sni: ash.d50f6225-23b4-3a7b-9f15-a0fb2fc16803.kailib.com
+- name: JP-055
+  type: trojan
+  server: giving-bird.rooster465.autos
+  port: 443
+  password: FC60532879
+  udp: true
+  skip-cert-verify: true
+  sni: giving-bird.rooster465.autos
+- name: JP-056
+  type: trojan
+  server: v2jp.k1.ssnss.live
+  port: 44184
+  password: d050aca3-9df2-4461-90ec-92373c1d7636
+  udp: true
+  skip-cert-verify: true
+- name: JP-057
+  type: trojan
+  server: 138.2.39.24
+  port: 443
+  password: ttfang
+  udp: true
+  skip-cert-verify: true
+  sni: ttfang.fange.me
+- name: JP-058
+  type: trojan
+  server: 160.251.136.55
+  port: 443
+  password: xiubaixue000
+  udp: true
+  skip-cert-verify: true
+  sni: hakuiteam.duckdns.org
 - name: JP-059
-  type: trojan
-  server: 45.80.191.177
-  port: 443
-  password: Fn9TZuYXiFYhsyp65T
-  udp: true
-  skip-cert-verify: true
-  sni: os-2.rise-fuji.com
-- name: JP-060
-  type: trojan
-  server: os-tr-5.cats22.net
-  port: 443
-  password: '!str18844@zxcvbn'
-  udp: true
-  skip-cert-verify: true
-- name: JP-061
-  type: trojan
-  server: 161.248.254.27
-  port: 443
-  password: 8r<[9'l6hAO#8ZQi
-  udp: true
-  skip-cert-verify: true
-  sni: Koma-YT.PAGeS.Dev
-- name: JP-062
-  type: trojan
-  server: os-2.rise-fuji.com
-  port: 443
-  password: Fn9TZuYXiFYhsyp65T
-  udp: true
-  skip-cert-verify: true
-  sni: os-2.rise-fuji.com
-- name: JP-063
-  type: trojan
-  server: 45.142.167.70
-  port: 443
-  password: q6UYkw9nUn6MYZz8Sp
-  udp: true
-  skip-cert-verify: true
-  sni: ty-2.tr202604.com
-- name: JP-064
-  type: trojan
-  server: ty-2.tr202604.com
-  port: 443
-  password: q6UYkw9nUn6MYZz8Sp
-  udp: true
-  skip-cert-verify: true
-- name: JP-065
-  type: trojan
-  server: ty-3.tr202605.com
-  port: 443
-  password: owreRY1bmquS1WcYN2
-  udp: true
-  skip-cert-verify: true
-- name: JP-066
-  type: trojan
-  server: ty-1.tr202604.com
-  port: 443
-  password: q6UYkw9nUn6MYZz8Sp
-  udp: true
-  skip-cert-verify: true
-- name: JP-067
-  type: trojan
-  server: official.tokyometropolis.odesa.ua
-  port: 2053
-  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
-  udp: true
-  skip-cert-verify: true
-- name: JP-068
-  type: trojan
-  server: official.tokyometropolis.ivano-frankivsk.ua
-  port: 2053
-  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
-  udp: true
-  skip-cert-verify: true
-- name: JP-069
-  type: vmess
-  server: 168.138.43.75
-  port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 168.138.43.75
-- name: JP-070
-  type: vmess
-  server: 141.11.139.102
-  port: 32515
-  uuid: 081dbf5a-d8b6-40c8-96f8-3c4ca9f50442
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: JP-071
   type: vless
   server: 177.3.88.104
   port: 46977
@@ -1332,6 +1252,123 @@ proxies:
     public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
     short-id: ''
   flow: xtls-rprx-vision
+- name: JP-060
+  type: trojan
+  server: ty-3.tr202605.com
+  port: 443
+  password: owreRY1bmquS1WcYN2
+  udp: true
+  skip-cert-verify: true
+- name: JP-061
+  type: trojan
+  server: kuame.missionsec.us
+  port: 443
+  password: FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D
+  udp: true
+  skip-cert-verify: true
+- name: JP-062
+  type: trojan
+  server: 95.214.166.76
+  port: 443
+  password: owreRY1bmquS1WcYN2
+  udp: true
+  skip-cert-verify: true
+  sni: ty-3.tr202605.com
+- name: JP-063
+  type: trojan
+  server: os-tr-5.cats22.net
+  port: 443
+  password: '!str18844@zxcvbn'
+  udp: true
+  skip-cert-verify: true
+- name: JP-064
+  type: trojan
+  server: ty-2.tr202604.com
+  port: 443
+  password: q6UYkw9nUn6MYZz8Sp
+  udp: true
+  skip-cert-verify: true
+- name: JP-065
+  type: trojan
+  server: 45.80.191.177
+  port: 443
+  password: Fn9TZuYXiFYhsyp65T
+  udp: true
+  skip-cert-verify: true
+  sni: os-2.rise-fuji.com
+- name: JP-066
+  type: trojan
+  server: official.tokyometropolis.odesa.ua
+  port: 2053
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  udp: true
+  skip-cert-verify: true
+- name: JP-067
+  type: trojan
+  server: os-2.rise-fuji.com
+  port: 443
+  password: Fn9TZuYXiFYhsyp65T
+  udp: true
+  skip-cert-verify: true
+  sni: os-2.rise-fuji.com
+- name: JP-068
+  type: trojan
+  server: 161.248.254.27
+  port: 443
+  password: 8r<[9'l6hAO#8ZQi
+  udp: true
+  skip-cert-verify: true
+  sni: Koma-YT.PAGeS.Dev
+- name: JP-069
+  type: trojan
+  server: 45.142.167.70
+  port: 443
+  password: q6UYkw9nUn6MYZz8Sp
+  udp: true
+  skip-cert-verify: true
+  sni: ty-2.tr202604.com
+- name: JP-070
+  type: trojan
+  server: ty-1.tr202604.com
+  port: 443
+  password: q6UYkw9nUn6MYZz8Sp
+  udp: true
+  skip-cert-verify: true
+- name: JP-071
+  type: trojan
+  server: official.tokyometropolis.ivano-frankivsk.ua
+  port: 2053
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  udp: true
+  skip-cert-verify: true
+- name: JP-072
+  type: vless
+  server: 23.175.24.80
+  port: 443
+  uuid: 1666cdd5-b83f-4dfd-bc46-3af4325e5d87
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.apple.com
+  reality-opts:
+    public-key: Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE
+    short-id: 9c29d5bf24cadfba
+  flow: xtls-rprx-vision
+- name: JP-073
+  type: ss
+  server: 84.247.155.196
+  port: 80
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+  udp: true
+- name: JP-074
+  type: ss
+  server: 84.247.155.196
+  port: 443
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+  udp: true
 - name: TW-001
   type: hysteria2
   server: vpn-tw-002.fastervpn.world
@@ -1363,28 +1400,32 @@ proxies:
   sni: iikk.j7qe.47mb.a.rros.cc
 - name: TW-005
   type: ss
-  server: 136.176.200.18
+  server: 136.176.200.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: TW-006
   type: ss
-  server: 136.176.200.9
+  server: 136.176.200.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: TW-007
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 136.176.200.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
 - name: TW-008
   type: vmess
   server: 136.176.200.8
@@ -1398,7 +1439,7 @@ proxies:
   servername: xmfhlpy.com
 - name: TW-009
   type: vmess
-  server: 136.176.200.15
+  server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1407,22 +1448,16 @@ proxies:
   tls: true
   skip-cert-verify: true
 - name: TW-010
-  type: trojan
-  server: 60.250.152.229
-  port: 8443
-  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
   skip-cert-verify: true
-  sni: official.taipeicitygovernment.chernovtsy.ua
 - name: TW-011
-  type: trojan
-  server: 220.128.135.193
-  port: 8443
-  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
-  udp: true
-  skip-cert-verify: true
-  sni: official.taipeicitygovernment.net.ua
-- name: TW-012
   type: trojan
   server: 220.128.135.193
   port: 3462
@@ -1430,7 +1465,7 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: a03.taipeicitygovernment.cn.ua
-- name: TW-013
+- name: TW-012
   type: trojan
   server: 60.250.152.234
   port: 3462
@@ -1438,6 +1473,13 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: a03.taipeicitygovernment.cn.ua
+- name: TW-013
+  type: trojan
+  server: 101.3.47.51
+  port: 443
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  udp: true
+  skip-cert-verify: true
 - name: TW-014
   type: trojan
   server: 60.250.152.234
@@ -1448,12 +1490,21 @@ proxies:
   sni: 66.42.40.132
 - name: TW-015
   type: trojan
-  server: 101.3.47.51
-  port: 443
-  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  server: 60.250.152.229
+  port: 8443
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
   udp: true
   skip-cert-verify: true
+  sni: official.taipeicitygovernment.chernovtsy.ua
 - name: TW-016
+  type: trojan
+  server: 220.128.135.193
+  port: 8443
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  udp: true
+  skip-cert-verify: true
+  sni: official.taipeicitygovernment.net.ua
+- name: TW-017
   type: trojan
   server: 60.250.152.230
   port: 8443
@@ -1461,7 +1512,7 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: official.taipeicitygovernment.ivano-frankivsk.ua
-- name: TW-017
+- name: TW-018
   type: trojan
   server: zhilegelian444.bpca2026.top
   port: 443
@@ -1469,14 +1520,6 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: zhilegelian444.bpca2026.top
-- name: TW-018
-  type: trojan
-  server: 211.20.156.191
-  port: 28150
-  password: i99Cef
-  udp: true
-  skip-cert-verify: true
-  sni: download.windowsupdate.com
 - name: TW-019
   type: trojan
   server: 211.20.156.191
@@ -1495,416 +1538,48 @@ proxies:
   sni: ctldl.windowsupdate.com
 - name: TW-021
   type: trojan
+  server: 211.20.156.191
+  port: 28150
+  password: i99Cef
+  udp: true
+  skip-cert-verify: true
+  sni: download.windowsupdate.com
+- name: TW-022
+  type: trojan
   server: a03.taipeicitygovernment.cn.ua
   port: 3462
   password: 736cd94d-7b94-3e44-8106-3419f64eaf09
   udp: true
   skip-cert-verify: true
   sni: 45.32.28.232
-- name: TW-022
+- name: TW-023
   type: trojan
   server: a12.taipeicitygovernment.org.ua
   port: 3462
   password: 736cd94d-7b94-3e44-8106-3419f64eaf09
   udp: true
   skip-cert-verify: true
-- name: TW-023
-  type: vless
-  server: 136.176.200.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: random
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
 - name: US-001
-  type: vmess
-  server: 162.251.61.46
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
+  type: hysteria2
+  server: 129.153.202.120
+  port: 443
+  password: 7afc60e328294e377a62701d4678e4d0
   skip-cert-verify: true
+  sni: www.bing.com
 - name: US-002
-  type: ss
-  server: 38.64.138.135
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  type: hysteria2
+  server: 129.153.220.80
+  port: 443
+  password: a1af96a453698e684a4837a5112cb1b2
+  skip-cert-verify: true
 - name: US-003
-  type: vmess
-  server: 38.128.66.241
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: US-004
-  type: ss
-  server: 67.220.73.247
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: DGjtV63aPW3E
-  udp: true
-- name: US-005
-  type: ss
-  server: 69.84.182.16
-  port: 443
-  cipher: none
-  password: 14b02e2a-8930-4afb-8412-ea4a4954ca5b
-  udp: true
-- name: US-006
-  type: ss
-  server: 50.62.88.16
-  port: 443
-  cipher: none
-  password: 14b02e2a-8930-4afb-8412-ea4a4954ca5b
-  udp: true
-- name: US-007
-  type: ss
-  server: 108.181.88.2
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 6yzcGxLalx0T
-  udp: true
-- name: US-008
-  type: ss
-  server: 216.106.178.169
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US-009
-  type: vless
-  server: 5.161.29.23
-  port: 443
-  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  servername: www.python.org
-  reality-opts:
-    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
-    short-id: f79125b987dc2e81
-  flow: xtls-rprx-vision
-- name: US-010
-  type: vless
-  server: 5.161.16.83
-  port: 443
-  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.oracle.com
-  reality-opts:
-    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
-    short-id: bec997b2f7
-- name: US-011
-  type: vless
-  server: 207.244.243.12
-  port: 443
-  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
-    short-id: d5f348390b201e86
-  flow: xtls-rprx-vision
-- name: US-012
-  type: vless
-  server: 121.127.34.133
-  port: 443
-  uuid: 4b0f681b-16c7-449e-a9f3-e2fda6690633
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: addons.mozilla.org
-  reality-opts:
-    public-key: QLR3FNBXTQ2Qx3jI29Vukzt1oyVWaEMZ6FI-Ch9711s
-    short-id: 1008dc7c
-  flow: xtls-rprx-vision
-- name: US-013
-  type: ss
-  server: 40.160.86.43
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: US-014
-  type: ss
-  server: 135.148.42.13
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: US-015
-  type: vless
-  server: 5.161.18.186
-  port: 443
-  uuid: 3c86ce8d-764e-4268-8271-2b6315919a4c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  servername: www.ya.ru
-  reality-opts:
-    public-key: TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M
-    short-id: 82ac653a007b1ae8
-  flow: xtls-rprx-vision
-- name: US-016
-  type: ss
-  server: 15.204.246.108
-  port: 8881
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: US-017
-  type: hysteria2
-  server: 3.16.50.88
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  skip-cert-verify: true
-  sni: vpn-us-004.fastervpn.world
-- name: US-018
-  type: ss
-  server: 15.204.247.244
-  port: 443
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-  udp: true
-- name: US-019
-  type: vless
-  server: 47.253.226.114
-  port: 443
-  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-    short-id: ''
-  flow: xtls-rprx-vision
-- name: US-020
-  type: trojan
-  server: 216.128.147.13
-  port: 443
-  password: wkmY1R4EcP
-  udp: true
-  skip-cert-verify: true
-  sni: z-v2-003274.kailib.com
-- name: US-021
-  type: ss
-  server: 15.204.247.244
-  port: 4444
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-  udp: true
-- name: US-022
-  type: vless
-  server: 162.251.60.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: US-023
-  type: vless
-  server: 185.95.231.156
-  port: 443
-  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.apple.com
-  reality-opts:
-    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
-    short-id: a3a578ab
-  flow: xtls-rprx-vision
-- name: US-024
-  type: vless
-  server: 159.89.87.21
-  port: 28190
-  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: aws.amazon.com
-  reality-opts:
-    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
-    short-id: ''
-  flow: xtls-rprx-vision
-- name: US-025
-  type: vless
-  server: 38.86.135.90
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: US-026
-  type: vless
-  server: 45.144.112.55
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: yahoo.com
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  flow: xtls-rprx-vision
-- name: US-027
-  type: vmess
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: none
-  udp: true
-- name: US-028
-  type: ss
-  server: 200.102.179.179
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: US-029
-  type: ss
-  server: 138.197.89.234
-  port: 28960
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-  udp: true
-- name: US-030
-  type: ss
-  server: 67.220.73.178
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US-031
-  type: ss
-  server: 108.181.133.138
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: H12pAAJYL
-  udp: true
-- name: US-032
-  type: ss
-  server: 38.99.82.34
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: TyWIy6paiFUX
-  udp: true
-- name: US-033
-  type: vmess
-  server: 185.242.5.218
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: US-034
-  type: vless
-  server: 38.145.220.193
-  port: 443
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
-    short-id: 446efed1ff571486
-  flow: xtls-rprx-vision
-- name: US-035
-  type: vless
-  server: 198.46.187.31
-  port: 52001
-  uuid: 408f08d0-898a-43ab-80b8-574c739ecfb1
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis
-    short-id: ef48b69e71f89afb
-  flow: xtls-rprx-vision
-- name: US-036
-  type: hysteria2
-  server: 47.89.232.46
-  port: 8443
-  password: 4afd4e1b1b0edd429b10d800a1cf64a7
-  skip-cert-verify: true
-  sni: hysteria2.local
-- name: US-037
-  type: ss
-  server: 173.244.56.9
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: US-038
-  type: vless
-  server: 23.238.110.6
-  port: 443
-  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: apple.com
-  reality-opts:
-    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
-    short-id: b53f8b8c
-  flow: xtls-rprx-vision
-- name: US-039
   type: ss
   server: 108.181.9.202
   port: 443
   cipher: chacha20-ietf-poly1305
   password: G5p6ww4o67HB
   udp: true
-- name: US-040
+- name: US-004
   type: vless
   server: 38.76.150.25
   port: 443
@@ -1918,7 +1593,81 @@ proxies:
     public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
     short-id: b55cf7eaff554a3d
   flow: xtls-rprx-vision
-- name: US-041
+- name: US-005
+  type: vmess
+  server: 185.242.5.218
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: US-006
+  type: vless
+  server: 38.145.220.193
+  port: 443
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  flow: xtls-rprx-vision
+- name: US-007
+  type: vless
+  server: 23.238.110.6
+  port: 443
+  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: apple.com
+  reality-opts:
+    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
+    short-id: b53f8b8c
+  flow: xtls-rprx-vision
+- name: US-008
+  type: ss
+  server: 173.244.56.6
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: US-009
+  type: ss
+  server: 173.244.56.9
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: US-010
+  type: trojan
+  server: 212.18.104.164
+  port: 14166
+  password: WQSShTQIMW
+  udp: true
+  skip-cert-verify: true
+  sni: v.qq.com
+- name: US-011
+  type: hysteria2
+  server: 47.89.232.46
+  port: 8443
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  skip-cert-verify: true
+  sni: hysteria2.local
+- name: US-012
+  type: ss
+  server: 69.84.182.16
+  port: 443
+  cipher: none
+  password: 14b02e2a-8930-4afb-8412-ea4a4954ca5b
+  udp: true
+- name: US-013
   type: trojan
   server: 107.174.218.92
   port: 8443
@@ -1926,52 +1675,21 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: 107.174.218.92
-- name: US-042
-  type: vmess
-  server: 38.110.1.246
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: US-043
-  type: vmess
-  server: 169.197.141.159
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: avgobeat.org
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-- name: US-044
-  type: vless
-  server: 149.40.57.135
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: US-045
+- name: US-014
   type: ss
-  server: 173.244.56.6
+  server: 50.62.88.16
   port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
+  cipher: none
+  password: 14b02e2a-8930-4afb-8412-ea4a4954ca5b
   udp: true
-- name: US-046
+- name: US-015
+  type: ss
+  server: 108.181.88.2
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6yzcGxLalx0T
+  udp: true
+- name: US-016
   type: vless
   server: 47.251.108.158
   port: 443
@@ -1985,27 +1703,73 @@ proxies:
     public-key: SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs
     short-id: 896f52ba2cfca903
   flow: xtls-rprx-vision
-- name: US-047
-  type: hysteria2
-  server: 129.153.202.120
+- name: US-017
+  type: trojan
+  server: 144.202.125.229
   port: 443
-  password: 7afc60e328294e377a62701d4678e4d0
-  skip-cert-verify: true
-  sni: www.bing.com
-- name: US-048
-  type: hysteria2
-  server: 129.153.220.80
-  port: 443
-  password: a1af96a453698e684a4837a5112cb1b2
-  skip-cert-verify: true
-- name: US-049
-  type: ss
-  server: 138.199.42.68
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  password: Bw5Mz7QkVp
   udp: true
-- name: US-050
+  skip-cert-verify: true
+  sni: z-v2-076744.kailib.com
+- name: US-018
+  type: vless
+  server: 179.254.94.184
+  port: 443
+  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.bing.com
+  reality-opts:
+    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
+    short-id: e6052385636f0700
+  flow: xtls-rprx-vision
+- name: US-019
+  type: trojan
+  server: 192.236.151.43
+  port: 443
+  password: OnHLrkVqZVtZyulTwC4bHrIbW7GyUDttKVNGEYVR12Y=
+  udp: true
+  skip-cert-verify: true
+- name: US-020
+  type: vless
+  server: 15.204.73.189
+  port: 45515
+  uuid: b324698f-66e4-42c3-b12a-75a99b2f6bf8
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: google.com
+  reality-opts:
+    public-key: A60WwZs4kcJZyW97qN8XzIumxIqKo18yR33X8DBT_UU
+    short-id: b8
+- name: US-021
+  type: trojan
+  server: 136.175.177.136
+  port: 8443
+  password: '740628'
+  udp: true
+  skip-cert-verify: true
+  sni: sj.cestbon.work
+- name: US-022
+  type: trojan
+  server: 179.255.132.69
+  port: 443
+  password: humanity
+  udp: true
+  skip-cert-verify: true
+  sni: www.cordweave.com
+- name: US-023
+  type: trojan
+  server: 179.253.241.115
+  port: 443
+  password: humanity
+  udp: true
+  skip-cert-verify: true
+  sni: www.cordweave.com
+- name: US-024
   type: vless
   server: 15.204.97.219
   port: 23576
@@ -2019,7 +1783,91 @@ proxies:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
   flow: xtls-rprx-vision
-- name: US-051
+- name: US-025
+  type: vless
+  server: 15.204.97.216
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: fuck.rkn
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  flow: xtls-rprx-vision
+- name: US-026
+  type: trojan
+  server: 103.224.182.214
+  port: 443
+  password: 7b561e94-42f3-4f92-979c-4cf97c328025
+  udp: true
+  skip-cert-verify: true
+- name: US-027
+  type: vmess
+  server: 162.251.61.46
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: US-028
+  type: vless
+  server: 179.254.92.134
+  port: 443
+  uuid: 7ad63b26-bf70-4872-8fab-ebaf73a1e19d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: assets-70.topp-con.xyz
+  reality-opts:
+    public-key: OQu-e59wDwOSwiBBawquNAPhg8Li1hmioWU2Up1TGDw
+    short-id: c33807f76b689c9a
+  flow: xtls-rprx-vision
+- name: US-029
+  type: vmess
+  server: 38.128.66.241
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: US-030
+  type: trojan
+  server: 4-4-3-mitivpn.global.ssl.fastly.net
+  port: 443
+  password: Mitivpn
+  udp: true
+  skip-cert-verify: true
+- name: US-031
+  type: hysteria2
+  server: 179.254.94.184
+  port: 8443
+  password: 0b396097d052915ef304b40d2bda6a2d
+  skip-cert-verify: true
+- name: US-032
+  type: ss
+  server: 38.64.138.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-033
+  type: vmess
+  server: 38.110.1.246
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: US-034
   type: vmess
   server: 38.91.107.49
   port: 18000
@@ -2027,20 +1875,179 @@ proxies:
   alterId: 0
   cipher: auto
   udp: true
-- name: US-052
-  type: vless
-  server: 82.148.230.249
+- name: US-035
+  type: trojan
+  server: 137.184.120.86
   port: 443
-  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  password: 6d0a7f2f-c26c-466a-8f90-d6630ba97928
+  udp: true
+  skip-cert-verify: true
+  sni: 829D7BDE-64B9-E759-C661-78BC73E582A0.1c2871ba-6025-61e2-e87f-a5c9e0ac8c1d.9d8f269f96b25232-759cbb36d6548597.kaufen
+- name: US-036
+  type: trojan
+  server: 143.198.62.157
+  port: 443
+  password: 6c6bcdab-767c-4a36-8419-4ebc8c3b7066
+  udp: true
+  skip-cert-verify: true
+  sni: 206.237.5.220
+- name: US-037
+  type: vless
+  server: 5.161.16.83
+  port: 443
+  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.oracle.com
+  reality-opts:
+    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
+    short-id: bec997b2f7
+- name: US-038
+  type: vless
+  server: 162.251.60.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: US-039
+  type: vless
+  server: 67.220.73.204
+  port: 16016
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
   udp: true
   tls: true
   skip-cert-verify: true
   client-fingerprint: chrome
   servername: www.apple.com
   reality-opts:
-    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
-    short-id: ae003b493b7cb759
+    public-key: k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0
+    short-id: 48050fab
   flow: xtls-rprx-vision
+- name: US-040
+  type: vless
+  server: 5.161.18.186
+  port: 443
+  uuid: 3c86ce8d-764e-4268-8271-2b6315919a4c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  servername: www.ya.ru
+  reality-opts:
+    public-key: TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M
+    short-id: 82ac653a007b1ae8
+  flow: xtls-rprx-vision
+- name: US-041
+  type: ss
+  server: 67.220.73.178
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-042
+  type: ss
+  server: 108.181.133.138
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: H12pAAJYL
+  udp: true
+- name: US-043
+  type: trojan
+  server: 45.61.136.197
+  port: 443
+  password: Bw5Mz7QkVp
+  udp: true
+  skip-cert-verify: true
+  sni: z-v2-077015.kailib.com
+- name: US-044
+  type: ss
+  server: 216.106.178.169
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-045
+  type: vless
+  server: 5.161.29.23
+  port: 443
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  servername: www.python.org
+  reality-opts:
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: f79125b987dc2e81
+  flow: xtls-rprx-vision
+- name: US-046
+  type: vless
+  server: 47.253.226.114
+  port: 443
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
+    short-id: ''
+  flow: xtls-rprx-vision
+- name: US-047
+  type: vmess
+  server: 67.220.95.3
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: none
+  udp: true
+- name: US-048
+  type: trojan
+  server: 167.88.61.85
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  udp: true
+  skip-cert-verify: true
+  sni: resources.browseseniorrolesandenhanceyourcareertoday.com
+- name: US-049
+  type: ss
+  server: 67.220.73.247
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: DGjtV63aPW3E
+  udp: true
+- name: US-050
+  type: trojan
+  server: 167.88.61.198
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  udp: true
+  skip-cert-verify: true
+  sni: cdn.browseseniorrolesandenhanceyourcareertoday.com
+- name: US-051
+  type: ss
+  server: 138.197.89.234
+  port: 28960
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+  udp: true
+- name: US-052
+  type: ss
+  server: 38.99.82.34
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
+  udp: true
 - name: US-053
   type: vless
   server: 38.125.120.177
@@ -2056,111 +2063,41 @@ proxies:
     short-id: 472c65f5eb2cec18
   flow: xtls-rprx-vision
 - name: US-054
-  type: trojan
-  server: 216.106.179.230
-  port: 9251
-  password: AE62539071
+  type: ss
+  server: 198.98.53.130
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
   udp: true
-  skip-cert-verify: true
-  sni: dl1-us.freeconnect.link
 - name: US-055
-  type: trojan
-  server: 216.152.155.59
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  type: vless
+  server: 159.89.87.21
+  port: 28190
+  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
   udp: true
+  tls: true
   skip-cert-verify: true
-  sni: api.nextjobopportunityandclaimyouridealrole.com
+  client-fingerprint: chrome
+  servername: aws.amazon.com
+  reality-opts:
+    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
+    short-id: ''
+  flow: xtls-rprx-vision
 - name: US-056
-  type: trojan
-  server: dl1-us.freeconnect.link
-  port: 9251
-  password: AE62539071@moral-cow.rooster465.autos
+  type: vless
+  server: 185.95.231.156
+  port: 443
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
   udp: true
+  tls: true
   skip-cert-verify: true
-  sni: dl1-us.freeconnect.link
+  client-fingerprint: chrome
+  servername: www.apple.com
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  flow: xtls-rprx-vision
 - name: US-057
-  type: vless
-  server: 15.204.97.216
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  flow: xtls-rprx-vision
-- name: US-058
-  type: trojan
-  server: 4-4-3-mitivpn.global.ssl.fastly.net
-  port: 443
-  password: Mitivpn
-  udp: true
-  skip-cert-verify: true
-- name: US-059
-  type: trojan
-  server: 162.216.231.86
-  port: 443
-  password: '3828095943467868160'
-  udp: true
-  skip-cert-verify: true
-  sni: main-hound.dolphin109.quest
-- name: US-060
-  type: trojan
-  server: 147.182.135.198
-  port: 443
-  password: 87ec85ad-8e8e-40a0-9b23-1fa8217c9647
-  udp: true
-  skip-cert-verify: true
-  sni: us-full.privateip.net
-- name: US-061
-  type: trojan
-  server: 45.76.60.234
-  port: 443
-  password: Bw5Mz7QkVp
-  udp: true
-  skip-cert-verify: true
-  sni: z-v2-074418.kailib.com
-- name: US-062
-  type: trojan
-  server: 155.138.209.175
-  port: 443
-  password: 8r<[9'l6hAO#8ZQi
-  udp: true
-  skip-cert-verify: true
-  sni: Koma-YT.PAGeS.Dev
-- name: US-063
-  type: hysteria2
-  server: 179.254.94.184
-  port: 8443
-  password: 0b396097d052915ef304b40d2bda6a2d
-  skip-cert-verify: true
-- name: US-064
-  type: vless
-  server: 179.254.94.184
-  port: 443
-  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.bing.com
-  reality-opts:
-    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
-    short-id: e6052385636f0700
-  flow: xtls-rprx-vision
-- name: US-065
-  type: trojan
-  server: 134.209.78.237
-  port: 443
-  password: ac07ddf4-a3ad-4272-a9de-d1209914cc2b
-  udp: true
-  skip-cert-verify: true
-  sni: quangtien.appsflyer.com
-- name: US-066
   type: vless
   server: 216.219.92.181
   port: 25323
@@ -2174,31 +2111,7 @@ proxies:
     public-key: MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4
     short-id: 9b4f3c3936a17085
   flow: xtls-rprx-vision
-- name: US-067
-  type: trojan
-  server: 15.204.237.31
-  port: 2083
-  password: 2ggAcGC8hJ
-  udp: true
-  skip-cert-verify: true
-  sni: USa-vp-31.MeTiKapps.Com
-- name: US-068
-  type: trojan
-  server: 144.202.125.229
-  port: 443
-  password: Bw5Mz7QkVp
-  udp: true
-  skip-cert-verify: true
-  sni: z-v2-076744.kailib.com
-- name: US-069
-  type: trojan
-  server: 137.184.120.86
-  port: 443
-  password: 6d0a7f2f-c26c-466a-8f90-d6630ba97928
-  udp: true
-  skip-cert-verify: true
-  sni: 829D7BDE-64B9-E759-C661-78BC73E582A0.1c2871ba-6025-61e2-e87f-a5c9e0ac8c1d.9d8f269f96b25232-759cbb36d6548597.kaufen
-- name: US-070
+- name: US-058
   type: trojan
   server: 54.67.99.40
   port: 443
@@ -2206,387 +2119,192 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: t03.ssrsub.com.xyz
-- name: US-071
-  type: trojan
-  server: 143.198.62.157
-  port: 443
-  password: 6c6bcdab-767c-4a36-8419-4ebc8c3b7066
-  udp: true
-  skip-cert-verify: true
-  sni: 206.237.5.220
-- name: US-072
-  type: vless
-  server: 162.35.101.177
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: 04535dt.us8.h1clayd.click
-  reality-opts:
-    public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
-    short-id: ba2a3dce62b99092
-- name: US-073
+- name: US-059
   type: trojan
   server: 152.67.228.132
   port: 443
   password: 15c33952
   udp: true
   skip-cert-verify: true
-- name: US-074
-  type: trojan
-  server: 192.236.151.43
-  port: 443
-  password: OnHLrkVqZVtZyulTwC4bHrIbW7GyUDttKVNGEYVR12Y=
-  udp: true
-  skip-cert-verify: true
-- name: US-075
-  type: trojan
-  server: 136.175.177.136
-  port: 8443
-  password: '740628'
-  udp: true
-  skip-cert-verify: true
-  sni: sj.cestbon.work
-- name: US-076
+- name: US-060
   type: vless
-  server: cloud-de04.dynv6.net
-  port: 8443
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  server: 38.86.135.90
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
   client-fingerprint: chrome
-  servername: tradingview.com
+  servername: cloudflare.com
   reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: US-077
-  type: vless
-  server: 48.102.35.157
-  port: 8443
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: tradingview.com
-  reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-  flow: xtls-rprx-vision
-- name: US-078
-  type: trojan
-  server: 216.106.186.33
-  port: 443
-  password: f0eb8c92ce8946aaba856569cff1a16b
-  udp: true
-  skip-cert-verify: true
-  sni: resources.findlocaljobnetworkandbuildcommunityconnections.com
-- name: US-079
-  type: trojan
-  server: 216.106.186.66
-  port: 443
-  password: 242a3d8eee5e4ed1a6bfa4141d549a25
-  udp: true
-  skip-cert-verify: true
-  sni: www.findlocaljobnetworkandbuildcommunityconnections.com
-- name: US-080
-  type: trojan
-  server: 212.18.104.164
-  port: 14166
-  password: WQSShTQIMW
-  udp: true
-  skip-cert-verify: true
-  sni: v.qq.com
-- name: US-081
-  type: trojan
-  server: 179.253.241.115
-  port: 443
-  password: humanity
-  udp: true
-  skip-cert-verify: true
-  sni: www.cordweave.com
-- name: US-082
-  type: trojan
-  server: 104.194.81.182
-  port: 443
-  password: '521314'
-  udp: true
-  skip-cert-verify: true
-  sni: tjplay.lxdxo.kdns.fr
-- name: US-083
-  type: trojan
-  server: 192.3.107.252
-  port: 443
-  password: 2ee85121-31de-4581-a492-eb00f606e392
-  udp: true
-  skip-cert-verify: true
-  sni: rc8.freeguard.org
-- name: US-084
-  type: trojan
-  server: 167.88.61.85
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  udp: true
-  skip-cert-verify: true
-  sni: resources.browseseniorrolesandenhanceyourcareertoday.com
-- name: US-085
-  type: trojan
-  server: 167.88.61.198
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  udp: true
-  skip-cert-verify: true
-  sni: cdn.browseseniorrolesandenhanceyourcareertoday.com
-- name: US-086
-  type: trojan
-  server: 179.255.132.69
-  port: 443
-  password: humanity
-  udp: true
-  skip-cert-verify: true
-  sni: www.cordweave.com
-- name: US-087
+- name: US-061
   type: trojan
   server: 151.101.201.194
   port: 443
   password: Mitivpn
   udp: true
   skip-cert-verify: true
-- name: US-088
-  type: trojan
-  server: 103.224.182.214
-  port: 443
-  password: 7b561e94-42f3-4f92-979c-4cf97c328025
-  udp: true
-  skip-cert-verify: true
-- name: US-089
-  type: trojan
-  server: 113.20.12.98
-  port: 443
-  password: 600421cf-11d7-429f-a65b-c30397f1bc03
-  udp: true
-  skip-cert-verify: true
-  sni: ca.freeguard.org
-- name: US-090
-  type: vless
-  server: 148.135.86.162
-  port: 10000
-  uuid: 327b1113-049e-4256-8d72-8815643dbb65
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: addons.mozilla.org
-  reality-opts:
-    public-key: DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU
-    short-id: a1b2c3d4
-  flow: xtls-rprx-vision
-- name: US-091
-  type: trojan
-  server: 152.53.80.195
-  port: 443
-  password: 600421cf-11d7-429f-a65b-c30397f1bc03
-  udp: true
-  skip-cert-verify: true
-  sni: abr2.freeguard.org
-- name: US-092
-  type: vless
-  server: 182.255.94.9
-  port: 443
-  uuid: c9b3f02b-3d7f-4b69-b00f-7872c9608d5b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: gateway.icloud.com
-  reality-opts:
-    public-key: 3cVOaCX8vwQzAlIy1L8-lwc01WCx2oaWvi06zI6gIiU
-    short-id: 19d8c94b5d362b3c
-  flow: xtls-rprx-vision
-- name: US-093
-  type: vless
-  server: clash.zehh.de5.net
-  port: 443
-  uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: gateway.icloud.com
-  reality-opts:
-    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
-    short-id: c5265be9bcd5c30c
-  flow: xtls-rprx-vision
-- name: US-094
-  type: trojan
-  server: 23.106.44.14
-  port: 443
-  password: 600421cf-11d7-429f-a65b-c30397f1bc03
-  udp: true
-  skip-cert-verify: true
-  sni: sj6.freeguard.org
-- name: US-095
-  type: trojan
-  server: 157.254.38.210
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-- name: US-096
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-- name: US-097
-  type: trojan
-  server: 51.81.203.233
-  port: 443
-  password: 2ee85121-31de-4581-a492-eb00f606e392
-  udp: true
-  skip-cert-verify: true
-  sni: rs4.freeguard.org
-- name: US-098
-  type: trojan
-  server: starlink-us6.mfa.cat
-  port: 443
-  password: sI0wl1bvYlSXu2RsMSAtAIMM
-  udp: true
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-- name: US-099
-  type: vless
-  server: 216.144.233.50
-  port: 23103
-  uuid: 1b777abb-e104-408e-b2a0-db3a38f433e4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.bing.com
-  reality-opts:
-    public-key: 8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw
-    short-id: 68fe8b46be07cec2
-  flow: xtls-rprx-vision
-- name: US-100
-  type: trojan
-  server: blog.findlocaljobnetworkandbuildcommunityconnections.com
-  port: 443
-  password: dba20dcb635e430fa4d3bfc303a149d2
-  udp: true
-  skip-cert-verify: true
-  sni: blog.findlocaljobnetworkandbuildcommunityconnections.com
-- name: US-101
-  type: trojan
-  server: resources.findlocaljobnetworkandbuildcommunityconnections.com
-  port: 443
-  password: f0eb8c92ce8946aaba856569cff1a16b
-  udp: true
-  skip-cert-verify: true
-  sni: resources.findlocaljobnetworkandbuildcommunityconnections.com
-- name: US-102
-  type: trojan
-  server: 198.23.229.250
-  port: 443
-  password: 2ee85121-31de-4581-a492-eb00f606e392
-  udp: true
-  skip-cert-verify: true
-  sni: rc6.freeguard.org
-- name: US-103
+- name: US-062
   type: trojan
   server: xjp.ziqiyun.xyz
   port: 443
   password: 7b561e94-42f3-4f92-979c-4cf97c328025
   udp: true
   skip-cert-verify: true
-- name: US-104
+- name: US-063
+  type: vless
+  server: 207.244.243.12
+  port: 443
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+    short-id: d5f348390b201e86
+  flow: xtls-rprx-vision
+- name: US-064
+  type: vmess
+  server: 169.197.141.159
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: avgobeat.org
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+- name: US-065
+  type: ss
+  server: 138.199.42.68
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: US-066
+  type: ss
+  server: 40.160.86.43
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: US-067
+  type: ss
+  server: 135.148.42.13
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: US-068
+  type: ss
+  server: 15.204.247.244
+  port: 4444
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+- name: US-069
   type: trojan
   server: shs.ziqiyun.xyz
   port: 443
   password: 7b561e94-42f3-4f92-979c-4cf97c328025
   udp: true
   skip-cert-verify: true
-- name: US-105
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+- name: US-070
+  type: ss
+  server: 15.204.246.108
+  port: 8881
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
   udp: true
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: US-106
+- name: US-071
+  type: vless
+  server: 121.127.34.133
+  port: 443
+  uuid: 4b0f681b-16c7-449e-a9f3-e2fda6690633
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: addons.mozilla.org
+  reality-opts:
+    public-key: QLR3FNBXTQ2Qx3jI29Vukzt1oyVWaEMZ6FI-Ch9711s
+    short-id: 1008dc7c
+  flow: xtls-rprx-vision
+- name: US-072
+  type: ss
+  server: 15.204.247.244
+  port: 443
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+- name: US-073
+  type: ss
+  server: 200.102.179.179
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: US-074
+  type: hysteria2
+  server: 3.16.50.88
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+  sni: vpn-us-004.fastervpn.world
+- name: US-075
+  type: vless
+  server: 149.40.57.135
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: US-076
+  type: vless
+  server: 198.46.187.31
+  port: 52001
+  uuid: 408f08d0-898a-43ab-80b8-574c739ecfb1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis
+    short-id: ef48b69e71f89afb
+  flow: xtls-rprx-vision
+- name: US-077
+  type: trojan
+  server: 216.106.179.230
+  port: 9251
+  password: AE62539071
+  udp: true
+  skip-cert-verify: true
+  sni: dl1-us.freeconnect.link
+- name: US-078
   type: trojan
   server: t03.ssrsub.com.xyz
   port: 443
   password: 640e3ef0-9c44-49a8-98f6-0895b11eecd6
   udp: true
   skip-cert-verify: true
-- name: US-107
-  type: trojan
-  server: 45.87.166.79
-  port: 443
-  password: Tn9ytcFXsOnbUsJYKJ
-  udp: true
-  skip-cert-verify: true
-  sni: us-3.tr202605.com
-- name: US-108
-  type: trojan
-  server: ngzydd.sub-zrj.com
-  port: 6811
-  password: 30f05ba0-9b94-422e-887c-d2d45918a06b
-  udp: true
-  skip-cert-verify: true
-  sni: streaming.sub-zrj.com
-- name: US-109
-  type: trojan
-  server: us-3.tr202605.com
-  port: 443
-  password: Tn9ytcFXsOnbUsJYKJ
-  udp: true
-  skip-cert-verify: true
-- name: US-110
-  type: trojan
-  server: updatess.sub-zrj.com
-  port: 6811
-  password: 30f05ba0-9b94-422e-887c-d2d45918a06b
-  udp: true
-  skip-cert-verify: true
-  sni: data.sub-zrj.com
-- name: US-111
-  type: trojan
-  server: updatess.sub-zrj.com
-  port: 6811
-  password: 2f653ecd-c290-451e-a848-f8f525bc5a21
-  udp: true
-  skip-cert-verify: true
-  sni: data.sub-zrj.com
-- name: US-112
-  type: trojan
-  server: decal.chowder.grimy.aliyungslb.com
-  port: 443
-  password: 9c2cd61e-fa64-3e6f-a817-132e17e11949
-  udp: true
-  skip-cert-verify: true
-  sni: edge.steam-dns.top.comcast.net
-- name: US-113
-  type: trojan
-  server: 192.238.238.62
-  port: 443
-  password: 9c2cd61e-fa64-3e6f-a817-132e17e11949
-  udp: true
-  skip-cert-verify: true
-  sni: origin-a.akamaihd.net
-- name: US-114
+- name: US-079
   type: vless
   server: cdn-usa.peregrine-sub.net
   port: 25323
@@ -2600,7 +2318,84 @@ proxies:
     public-key: MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4
     short-id: 9b4f3c3936a17085
   flow: xtls-rprx-vision
-- name: US-115
+- name: US-080
+  type: trojan
+  server: 113.20.12.98
+  port: 443
+  password: 600421cf-11d7-429f-a65b-c30397f1bc03
+  udp: true
+  skip-cert-verify: true
+  sni: ca.freeguard.org
+- name: US-081
+  type: vless
+  server: 162.35.101.177
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: 04535dt.us8.h1clayd.click
+  reality-opts:
+    public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
+    short-id: ba2a3dce62b99092
+- name: US-082
+  type: trojan
+  server: 216.106.186.33
+  port: 443
+  password: f0eb8c92ce8946aaba856569cff1a16b
+  udp: true
+  skip-cert-verify: true
+  sni: resources.findlocaljobnetworkandbuildcommunityconnections.com
+- name: US-083
+  type: trojan
+  server: 216.106.186.66
+  port: 443
+  password: 242a3d8eee5e4ed1a6bfa4141d549a25
+  udp: true
+  skip-cert-verify: true
+  sni: www.findlocaljobnetworkandbuildcommunityconnections.com
+- name: US-084
+  type: trojan
+  server: 23.106.44.14
+  port: 443
+  password: 600421cf-11d7-429f-a65b-c30397f1bc03
+  udp: true
+  skip-cert-verify: true
+  sni: sj6.freeguard.org
+- name: US-085
+  type: trojan
+  server: 45.76.60.234
+  port: 443
+  password: Bw5Mz7QkVp
+  udp: true
+  skip-cert-verify: true
+  sni: z-v2-074418.kailib.com
+- name: US-086
+  type: trojan
+  server: 155.138.209.175
+  port: 443
+  password: 8r<[9'l6hAO#8ZQi
+  udp: true
+  skip-cert-verify: true
+  sni: Koma-YT.PAGeS.Dev
+- name: US-087
+  type: trojan
+  server: dl1-us.freeconnect.link
+  port: 9251
+  password: AE62539071@moral-cow.rooster465.autos
+  udp: true
+  skip-cert-verify: true
+  sni: dl1-us.freeconnect.link
+- name: US-088
+  type: trojan
+  server: 104.194.81.182
+  port: 443
+  password: '521314'
+  udp: true
+  skip-cert-verify: true
+  sni: tjplay.lxdxo.kdns.fr
+- name: US-089
   type: trojan
   server: us10.ssr.ee
   port: 443
@@ -2608,23 +2403,291 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: us10.ssr.ee
-- name: US-116
+- name: US-090
+  type: trojan
+  server: 216.152.155.59
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  udp: true
+  skip-cert-verify: true
+  sni: api.nextjobopportunityandclaimyouridealrole.com
+- name: US-091
+  type: trojan
+  server: blog.findlocaljobnetworkandbuildcommunityconnections.com
+  port: 443
+  password: dba20dcb635e430fa4d3bfc303a149d2
+  udp: true
+  skip-cert-verify: true
+  sni: blog.findlocaljobnetworkandbuildcommunityconnections.com
+- name: US-092
+  type: vless
+  server: 48.102.35.157
+  port: 8443
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: tradingview.com
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  flow: xtls-rprx-vision
+- name: US-093
+  type: vless
+  server: cloud-de04.dynv6.net
+  port: 8443
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: tradingview.com
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  flow: xtls-rprx-vision
+- name: US-094
+  type: trojan
+  server: resources.findlocaljobnetworkandbuildcommunityconnections.com
+  port: 443
+  password: f0eb8c92ce8946aaba856569cff1a16b
+  udp: true
+  skip-cert-verify: true
+  sni: resources.findlocaljobnetworkandbuildcommunityconnections.com
+- name: US-095
+  type: trojan
+  server: 162.216.231.86
+  port: 443
+  password: '3828095943467868160'
+  udp: true
+  skip-cert-verify: true
+  sni: main-hound.dolphin109.quest
+- name: US-096
+  type: vless
+  server: 148.135.86.162
+  port: 10000
+  uuid: 327b1113-049e-4256-8d72-8815643dbb65
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: addons.mozilla.org
+  reality-opts:
+    public-key: DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU
+    short-id: a1b2c3d4
+  flow: xtls-rprx-vision
+- name: US-097
+  type: trojan
+  server: 51.81.203.233
+  port: 443
+  password: 2ee85121-31de-4581-a492-eb00f606e392
+  udp: true
+  skip-cert-verify: true
+  sni: rs4.freeguard.org
+- name: US-098
+  type: trojan
+  server: us-3.tr202605.com
+  port: 443
+  password: Tn9ytcFXsOnbUsJYKJ
+  udp: true
+  skip-cert-verify: true
+- name: US-099
+  type: trojan
+  server: 157.254.38.210
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+- name: US-100
+  type: trojan
+  server: 216.128.147.13
+  port: 443
+  password: wkmY1R4EcP
+  udp: true
+  skip-cert-verify: true
+  sni: z-v2-003274.kailib.com
+- name: US-101
+  type: vless
+  server: 182.255.94.9
+  port: 443
+  uuid: c9b3f02b-3d7f-4b69-b00f-7872c9608d5b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: gateway.icloud.com
+  reality-opts:
+    public-key: 3cVOaCX8vwQzAlIy1L8-lwc01WCx2oaWvi06zI6gIiU
+    short-id: 19d8c94b5d362b3c
+  flow: xtls-rprx-vision
+- name: US-102
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+- name: US-103
+  type: trojan
+  server: 192.238.238.62
+  port: 443
+  password: 9c2cd61e-fa64-3e6f-a817-132e17e11949
+  udp: true
+  skip-cert-verify: true
+  sni: origin-a.akamaihd.net
+- name: US-104
+  type: trojan
+  server: 192.3.107.252
+  port: 443
+  password: 2ee85121-31de-4581-a492-eb00f606e392
+  udp: true
+  skip-cert-verify: true
+  sni: rc8.freeguard.org
+- name: US-105
   type: trojan
   server: updatess.sub-zrj.com
-  port: 2323
+  port: 6811
   password: 30f05ba0-9b94-422e-887c-d2d45918a06b
   udp: true
   skip-cert-verify: true
   sni: data.sub-zrj.com
-- name: US-117
+- name: US-106
+  type: trojan
+  server: 147.182.135.198
+  port: 443
+  password: 87ec85ad-8e8e-40a0-9b23-1fa8217c9647
+  udp: true
+  skip-cert-verify: true
+  sni: us-full.privateip.net
+- name: US-107
   type: trojan
   server: updatess.sub-zrj.com
-  port: 2323
+  port: 6811
   password: 2f653ecd-c290-451e-a848-f8f525bc5a21
   udp: true
   skip-cert-verify: true
   sni: data.sub-zrj.com
+- name: US-108
+  type: trojan
+  server: 134.209.78.237
+  port: 443
+  password: ac07ddf4-a3ad-4272-a9de-d1209914cc2b
+  udp: true
+  skip-cert-verify: true
+  sni: quangtien.appsflyer.com
+- name: US-109
+  type: trojan
+  server: starlink-us6.mfa.cat
+  port: 443
+  password: sI0wl1bvYlSXu2RsMSAtAIMM
+  udp: true
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+- name: US-110
+  type: trojan
+  server: 198.23.229.250
+  port: 443
+  password: 2ee85121-31de-4581-a492-eb00f606e392
+  udp: true
+  skip-cert-verify: true
+  sni: rc6.freeguard.org
+- name: US-111
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: US-112
+  type: trojan
+  server: 45.87.166.79
+  port: 443
+  password: Tn9ytcFXsOnbUsJYKJ
+  udp: true
+  skip-cert-verify: true
+  sni: us-3.tr202605.com
+- name: US-113
+  type: ss
+  server: 174.140.226.228
+  port: 45341
+  cipher: chacha20-ietf-poly1305
+  password: 8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v
+  udp: true
+- name: US-114
+  type: vless
+  server: clash.zehh.de5.net
+  port: 443
+  uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: gateway.icloud.com
+  reality-opts:
+    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
+    short-id: c5265be9bcd5c30c
+  flow: xtls-rprx-vision
+- name: US-115
+  type: trojan
+  server: 152.53.80.195
+  port: 443
+  password: 600421cf-11d7-429f-a65b-c30397f1bc03
+  udp: true
+  skip-cert-verify: true
+  sni: abr2.freeguard.org
+- name: US-116
+  type: trojan
+  server: decal.chowder.grimy.aliyungslb.com
+  port: 443
+  password: 9c2cd61e-fa64-3e6f-a817-132e17e11949
+  udp: true
+  skip-cert-verify: true
+  sni: edge.steam-dns.top.comcast.net
+- name: US-117
+  type: vless
+  server: 82.148.230.249
+  port: 443
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.apple.com
+  reality-opts:
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
+  flow: xtls-rprx-vision
 - name: US-118
+  type: ss
+  server: wiki.funnyzauber.monster
+  port: 45341
+  cipher: chacha20-ietf-poly1305
+  password: 8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v
+  udp: true
+- name: US-119
+  type: trojan
+  server: 15.204.237.31
+  port: 2083
+  password: 2ggAcGC8hJ
+  udp: true
+  skip-cert-verify: true
+  sni: USa-vp-31.MeTiKapps.Com
+- name: US-120
+  type: trojan
+  server: ngzydd.sub-zrj.com
+  port: 6811
+  password: 30f05ba0-9b94-422e-887c-d2d45918a06b
+  udp: true
+  skip-cert-verify: true
+  sni: streaming.sub-zrj.com
+- name: US-121
   type: vless
   server: 84.75.64.239
   port: 443
@@ -2637,7 +2700,7 @@ proxies:
   reality-opts:
     public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
     short-id: 3c32e1d148f1b29c
-- name: US-119
+- name: US-122
   type: vless
   server: 84.75.64.154
   port: 443
@@ -2650,7 +2713,23 @@ proxies:
   reality-opts:
     public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
     short-id: 3c32e1d148f1b29c
-- name: US-120
+- name: US-123
+  type: trojan
+  server: updatess.sub-zrj.com
+  port: 2323
+  password: 2f653ecd-c290-451e-a848-f8f525bc5a21
+  udp: true
+  skip-cert-verify: true
+  sni: data.sub-zrj.com
+- name: US-124
+  type: trojan
+  server: updatess.sub-zrj.com
+  port: 2323
+  password: 30f05ba0-9b94-422e-887c-d2d45918a06b
+  udp: true
+  skip-cert-verify: true
+  sni: data.sub-zrj.com
+- name: US-125
   type: trojan
   server: ngzydd.sub-zrj.com
   port: 2323
@@ -2658,105 +2737,159 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: streaming.sub-zrj.com
-- name: US-121
-  type: ss
-  server: wiki.funnyzauber.monster
-  port: 45341
-  cipher: chacha20-ietf-poly1305
-  password: 8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v
-  udp: true
-- name: US-122
-  type: ss
-  server: 174.140.226.228
-  port: 45341
-  cipher: chacha20-ietf-poly1305
-  password: 8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v
-  udp: true
-- name: US-123
-  type: trojan
-  server: 45.61.136.197
-  port: 443
-  password: Bw5Mz7QkVp
-  udp: true
-  skip-cert-verify: true
-  sni: z-v2-077015.kailib.com
-- name: US-124
-  type: ss
-  server: 23.230.52.119
-  port: 42878
-  cipher: chacha20-ietf-poly1305
-  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
-  udp: true
-- name: US-125
-  type: vless
-  server: 67.220.73.204
-  port: 16016
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.apple.com
-  reality-opts:
-    public-key: k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0
-    short-id: 48050fab
-  flow: xtls-rprx-vision
 - name: US-126
   type: vless
-  server: 179.254.92.134
-  port: 443
-  uuid: 7ad63b26-bf70-4872-8fab-ebaf73a1e19d
+  server: 216.144.233.50
+  port: 23103
+  uuid: 1b777abb-e104-408e-b2a0-db3a38f433e4
   udp: true
   tls: true
   skip-cert-verify: true
   client-fingerprint: chrome
-  servername: assets-70.topp-con.xyz
+  servername: www.bing.com
   reality-opts:
-    public-key: OQu-e59wDwOSwiBBawquNAPhg8Li1hmioWU2Up1TGDw
-    short-id: c33807f76b689c9a
+    public-key: 8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw
+    short-id: 68fe8b46be07cec2
   flow: xtls-rprx-vision
 - name: US-127
-  type: ss
-  server: 198.98.53.130
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
-  udp: true
-- name: US-128
-  type: vless
-  server: 15.204.73.189
-  port: 45515
-  uuid: b324698f-66e4-42c3-b12a-75a99b2f6bf8
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: google.com
-  reality-opts:
-    public-key: A60WwZs4kcJZyW97qN8XzIumxIqKo18yR33X8DBT_UU
-    short-id: b8
-- name: US-129
-  type: vless
-  server: 82.148.230.250
-  port: 443
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.apple.com
-  reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  flow: xtls-rprx-vision
-- name: US-130
   type: ss
   server: 15.204.247.206
   port: 4444
   cipher: aes-256-gcm
   password: pKEW8JPByTVTLtM
   udp: true
+- name: US-128
+  type: ss
+  server: 23.230.52.119
+  port: 42878
+  cipher: chacha20-ietf-poly1305
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+  udp: true
+- name: US-129
+  type: vmess
+  server: 129.146.77.248
+  port: 39495
+  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers: {}
+- name: US-130
+  type: vless
+  server: 5.34.178.120
+  port: 443
+  uuid: 23b848b7-93e5-4d96-b36d-ed704912e5b7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: 4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw
+    short-id: e16bbf1a5bee2321
+  flow: xtls-rprx-vision
+- name: US-131
+  type: vless
+  server: 195.211.98.43
+  port: 443
+  uuid: 1b4b11d5-4c2d-4533-9a55-636757cdee94
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA
+    short-id: 9c56fddf237e8eaf
+  flow: xtls-rprx-vision
+- name: US-132
+  type: vless
+  server: dh4vwwgmsx80v.cloudfront.net
+  port: 443
+  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: dh4vwwgmsx80v.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /Cpanel/logs/api/key65456454564
+    headers: {}
+- name: US-133
+  type: vless
+  server: inch.crossnet.ir
+  port: 443
+  uuid: 0c611872-b684-00a2-98b7-19ac69585e77
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: djweh9i8ltdsj.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /login
+    headers:
+      Host: djweh9i8ltdsj.cloudfront.net
+- name: US-134
+  type: vless
+  server: 84.75.64.151
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: c3c488t.de27.hopnode.icu
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+- name: US-135
+  type: vless
+  server: 84.75.64.160
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: 55661dt.nl9.hopnode.icu
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+- name: US-136
+  type: ss
+  server: 15.204.247.124
+  port: 2375
+  cipher: aes-256-gcm
+  password: faBAoD54k87UJG7
+  udp: true
+- name: US-137
+  type: vless
+  server: 84.75.64.61
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: bdc5a0t.lt3.h1clayd.click
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
 - name: HK-001
+  type: vless
+  server: 179.69.116.216
+  port: 2083
+  uuid: f49f19c4-2c6c-42c7-8e28-89110daf3198
+  udp: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: service-b8141146c0a9
+- name: HK-002
   type: vless
   server: 156.245.236.104
   port: 59317
@@ -2766,15 +2899,6 @@ proxies:
   ws-opts:
     path: /adac6223
     headers: {}
-- name: HK-002
-  type: hysteria2
-  server: 152.32.254.68
-  port: 5010
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  skip-cert-verify: true
-  sni: nas.aizhzo.com
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
 - name: HK-003
   type: hysteria2
   server: vpn-hk-004.fastervpn.world
@@ -2783,55 +2907,37 @@ proxies:
   skip-cert-verify: true
   sni: vpn-hk-004.fastervpn.world
 - name: HK-004
-  type: vmess
-  server: dog-hk.kunlun01dns.com
-  port: 21020
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: HK-005
-  type: vmess
-  server: dog-hk.kunlun01dns.com
-  port: 21021
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: HK-006
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers: {}
-- name: HK-007
-  type: hysteria2
-  server: 202.146.222.89
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  skip-cert-verify: true
-  sni: 202.146.222.89
-- name: HK-008
   type: hysteria2
   server: 192.253.229.199
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   skip-cert-verify: true
   sni: vpn-hk-004.fastervpn.world
-- name: HK-009
-  type: ss
-  server: 47.242.116.137
-  port: 10612
-  cipher: aes-256-gcm
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+- name: HK-005
+  type: hysteria2
+  server: 202.146.222.89
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+  sni: 202.146.222.89
+- name: HK-006
+  type: hysteria2
+  server: 152.32.254.68
+  port: 5010
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  skip-cert-verify: true
+  sni: nas.aizhzo.com
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: HK-007
+  type: trojan
+  server: peaceful-lamprey.otter826.click
+  port: 443
+  password: UX82473651
   udp: true
-- name: HK-010
+  skip-cert-verify: true
+  sni: peaceful-lamprey.otter826.click
+- name: HK-008
   type: vless
   server: 91.199.84.134
   port: 443
@@ -2841,15 +2947,7 @@ proxies:
   skip-cert-verify: true
   client-fingerprint: chrome
   servername: ekb.eg
-- name: HK-011
-  type: trojan
-  server: peaceful-lamprey.otter826.click
-  port: 443
-  password: UX82473651
-  udp: true
-  skip-cert-verify: true
-  sni: peaceful-lamprey.otter826.click
-- name: HK-012
+- name: HK-009
   type: trojan
   server: 152.175.12.244
   port: 55619
@@ -2857,6 +2955,27 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: www.biliimg.com
+- name: HK-010
+  type: ss
+  server: 151.247.44.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: HK-011
+  type: ss
+  server: 151.247.44.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: HK-012
+  type: ss
+  server: 154.16.183.190
+  port: 443
+  cipher: none
+  password: 59fc5f8c-5697-4eb8-acf2-8ae363f203a2
+  udp: true
 - name: HK-013
   type: trojan
   server: 152.175.12.244
@@ -2869,7 +2988,7 @@ proxies:
   type: trojan
   server: 152.175.12.244
   port: 55619
-  password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
+  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
   udp: true
   skip-cert-verify: true
   sni: www.biliimg.com
@@ -2877,7 +2996,7 @@ proxies:
   type: trojan
   server: 152.175.12.244
   port: 55619
-  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
+  password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
   udp: true
   skip-cert-verify: true
   sni: www.biliimg.com
@@ -2890,50 +3009,44 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
 - name: HK-017
-  type: ss
-  server: 151.247.44.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
   udp: true
+  skip-cert-verify: true
+  sni: www.biliimg.com
 - name: HK-018
-  type: ss
-  server: 154.16.183.190
-  port: 443
-  cipher: none
-  password: 59fc5f8c-5697-4eb8-acf2-8ae363f203a2
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
   udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers: {}
 - name: HK-019
-  type: ss
-  server: 151.247.44.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  type: hysteria2
+  server: 31.57.248.176
+  port: 50160
+  password: b0917015b656b3dd2286b5633af0c5c1
+  skip-cert-verify: true
+  sni: www.bing.com#馃嚟馃嚢|hk|@wxgqlfx|147
 - name: HK-020
-  type: ss
-  server: 38.207.142.92
-  port: 3443
-  cipher: chacha20-ietf-poly1305
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: HK-021
-  type: trojan
-  server: 103.188.235.3
-  port: 321
-  password: 2f653ecd-c290-451e-a848-f8f525bc5a21
-  udp: true
-  skip-cert-verify: true
-  sni: data.sub-zrj.com
-- name: HK-022
-  type: trojan
-  server: 20.255.249.111
-  port: 443
-  password: 459d23f4-dcfd-4fef-9ba3-ef0ad10fc336
-  udp: true
-  skip-cert-verify: true
-  sni: jp.mjt001.com
-- name: HK-023
   type: trojan
   server: 20.255.74.102
   port: 443
@@ -2941,29 +3054,48 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: jp.iamnotagoodman.com
-- name: HK-024
-  type: trojan
-  server: 20.255.152.222
-  port: 443
-  password: 8aab51da-6b67-4bd2-b6e6-5ab3008cf53e
-  udp: true
-  skip-cert-verify: true
-  sni: jp.iamnotagoodman.com
-- name: HK-025
-  type: trojan
-  server: 20.187.85.198
-  port: 443
-  password: b26e31e5-eac1-45b0-9069-83830bd69521
-  udp: true
-  skip-cert-verify: true
-  sni: hkt.iamnotagoodman.com
-- name: HK-026
+- name: HK-022
   type: trojan
   server: 83.229.121.78
   port: 8443
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   udp: true
   skip-cert-verify: true
+- name: HK-023
+  type: trojan
+  server: 103.188.235.3
+  port: 321
+  password: 2f653ecd-c290-451e-a848-f8f525bc5a21
+  udp: true
+  skip-cert-verify: true
+  sni: data.sub-zrj.com
+- name: HK-024
+  type: trojan
+  server: 83.229.121.78
+  port: 8443
+  password: 8r<[9'l6hAO#8ZQi
+  udp: true
+  skip-cert-verify: true
+  sni: Koma-YT.PAGeS.Dev
+- name: HK-025
+  type: vmess
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: HK-026
+  type: trojan
+  server: 20.255.249.111
+  port: 443
+  password: 459d23f4-dcfd-4fef-9ba3-ef0ad10fc336
+  udp: true
+  skip-cert-verify: true
+  sni: jp.mjt001.com
 - name: HK-027
   type: vmess
   server: 151.247.44.6
@@ -2977,43 +3109,13 @@ proxies:
   servername: xmfhlpy.com
 - name: HK-028
   type: trojan
-  server: 58.152.18.71
+  server: 20.255.152.222
   port: 443
-  password: 76d630f2af6619c4a5de0ef953df3c6a
+  password: 8aab51da-6b67-4bd2-b6e6-5ab3008cf53e
   udp: true
   skip-cert-verify: true
-  sni: www.nintendogames.net
+  sni: jp.iamnotagoodman.com
 - name: HK-029
-  type: vmess
-  server: 151.247.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: HK-030
-  type: trojan
-  server: 83.229.121.78
-  port: 8443
-  password: 8r<[9'l6hAO#8ZQi
-  udp: true
-  skip-cert-verify: true
-  sni: Koma-YT.PAGeS.Dev
-- name: HK-031
-  type: vmess
-  server: 151.247.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: HK-032
   type: vless
   server: 151.247.44.7
   port: 52014
@@ -3027,69 +3129,23 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: HK-033
-  type: hysteria2
-  server: 31.57.248.176
-  port: 50160
-  password: b0917015b656b3dd2286b5633af0c5c1
-  skip-cert-verify: true
-  sni: www.bing.com#馃嚟馃嚢|hk|@wxgqlfx|147
-- name: HK-034
+- name: HK-030
   type: trojan
-  server: 45.90.208.21
+  server: 20.187.85.198
   port: 443
-  password: qhVUwyWuPbYCYH5Dum
+  password: b26e31e5-eac1-45b0-9069-83830bd69521
   udp: true
   skip-cert-verify: true
-- name: HK-035
-  type: vless
-  server: 179.69.116.216
-  port: 2083
-  uuid: f49f19c4-2c6c-42c7-8e28-89110daf3198
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: service-b8141146c0a9
-- name: HK-036
+  sni: hkt.iamnotagoodman.com
+- name: HK-031
   type: trojan
-  server: 152.175.12.244
-  port: 55619
-  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
-  udp: true
-  skip-cert-verify: true
-  sni: www.biliimg.com
-- name: HK-037
-  type: trojan
-  server: 91.199.84.39
+  server: 58.152.18.71
   port: 443
-  password: IQ68037294
+  password: 76d630f2af6619c4a5de0ef953df3c6a
   udp: true
   skip-cert-verify: true
-  sni: magical-kodiak.rooster465.autos
-- name: HK-038
-  type: trojan
-  server: 91.199.84.34
-  port: 443
-  password: NQ26071394
-  udp: true
-  skip-cert-verify: true
-  sni: wealthy-loon.rooster465.autos
-- name: HK-039
-  type: trojan
-  server: hk-2.tr202605.com
-  port: 465
-  password: owreRY1bmquS1WcYN2
-  udp: true
-  skip-cert-verify: true
-- name: HK-040
-  type: trojan
-  server: 119.246.1.143
-  port: 443
-  password: BxceQaOe
-  udp: true
-  skip-cert-verify: true
-  sni: t.me/ripaojiedian
-- name: HK-041
+  sni: www.nintendogames.net
+- name: HK-032
   type: trojan
   server: 91.199.84.39
   port: 443
@@ -3097,7 +3153,30 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: magical-kodiak.rooster465.autos
-- name: HK-042
+- name: HK-033
+  type: trojan
+  server: 91.199.84.34
+  port: 443
+  password: NQ26071394
+  udp: true
+  skip-cert-verify: true
+  sni: wealthy-loon.rooster465.autos
+- name: HK-034
+  type: trojan
+  server: 91.199.84.39
+  port: 443
+  password: IQ68037294
+  udp: true
+  skip-cert-verify: true
+  sni: magical-kodiak.rooster465.autos
+- name: HK-035
+  type: trojan
+  server: 45.141.46.91
+  port: 465
+  password: 65fQmPHHbPcBCfvSHt
+  udp: true
+  skip-cert-verify: true
+- name: HK-036
   type: trojan
   server: still-goose.otter826.click
   port: 443
@@ -3105,7 +3184,22 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: still-goose.otter826.click
-- name: HK-043
+- name: HK-037
+  type: trojan
+  server: 119.246.1.143
+  port: 443
+  password: BxceQaOe
+  udp: true
+  skip-cert-verify: true
+  sni: t.me/ripaojiedian
+- name: HK-038
+  type: trojan
+  server: hk-2.tr202605.com
+  port: 465
+  password: 65fQmPHHbPcBCfvSHt
+  udp: true
+  skip-cert-verify: true
+- name: HK-039
   type: trojan
   server: dear-cockatoo.otter826.click
   port: 443
@@ -3113,14 +3207,14 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: dear-cockatoo.otter826.click
-- name: HK-044
+- name: HK-040
   type: trojan
-  server: 20.205.37.136
+  server: 45.90.208.21
   port: 443
-  password: aef2ca33-b162-409f-8f16-4c736c338412
+  password: qhVUwyWuPbYCYH5Dum
   udp: true
   skip-cert-verify: true
-- name: HK-045
+- name: HK-041
   type: trojan
   server: 20.2.9.167
   port: 443
@@ -3128,37 +3222,14 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: jp.mjt001.com
-- name: HK-046
+- name: HK-042
   type: trojan
-  server: hk-2.tr202605.com
-  port: 465
-  password: 65fQmPHHbPcBCfvSHt
-  udp: true
-  skip-cert-verify: true
-- name: HK-047
-  type: trojan
-  server: 45.141.46.91
-  port: 465
-  password: 65fQmPHHbPcBCfvSHt
-  udp: true
-  skip-cert-verify: true
-- name: HK-048
-  type: trojan
-  server: 103.235.46.40
+  server: 20.205.37.136
   port: 443
-  password: 72d8e820-7926-4ce3-a87c-b6969f425c79
+  password: aef2ca33-b162-409f-8f16-4c736c338412
   udp: true
   skip-cert-verify: true
-  sni: www.baidu.com
-- name: HK-049
-  type: trojan
-  server: 103.235.46.102
-  port: 443
-  password: 72d8e820-7926-4ce3-a87c-b6969f425c79
-  udp: true
-  skip-cert-verify: true
-  sni: $$www.baidu.com
-- name: HK-050
+- name: HK-043
   type: trojan
   server: 103.235.46.115
   port: 443
@@ -3166,15 +3237,30 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: $$www.baidu.com
-- name: HK-051
+- name: HK-044
   type: trojan
-  server: 45.141.46.78
-  port: 465
-  password: 65fQmPHHbPcBCfvSHt
+  server: 103.235.46.40
+  port: 443
+  password: 72d8e820-7926-4ce3-a87c-b6969f425c79
   udp: true
   skip-cert-verify: true
-  sni: hk-2.tr202605.com
-- name: HK-052
+  sni: www.baidu.com
+- name: HK-045
+  type: trojan
+  server: 103.235.46.102
+  port: 443
+  password: 72d8e820-7926-4ce3-a87c-b6969f425c79
+  udp: true
+  skip-cert-verify: true
+  sni: $$www.baidu.com
+- name: HK-046
+  type: trojan
+  server: hk-2.tr202605.com
+  port: 465
+  password: owreRY1bmquS1WcYN2
+  udp: true
+  skip-cert-verify: true
+- name: HK-047
   type: trojan
   server: 45.141.46.82
   port: 465
@@ -3182,129 +3268,50 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: hk-2.tr202605.com
-- name: GB-001
-  type: ss
-  server: 198.244.202.215
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK-048
+  type: trojan
+  server: 45.141.46.78
+  port: 465
+  password: 65fQmPHHbPcBCfvSHt
   udp: true
-- name: GB-002
-  type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  udp: true
-- name: GB-003
-  type: ss
-  server: 185.122.130.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: GB-004
+  skip-cert-verify: true
+  sni: hk-2.tr202605.com
+- name: HK-049
   type: vmess
-  server: 142.202.51.42
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 38.55.96.246
+  port: 2082
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: GB-005
-  type: vless
-  server: 82.39.171.12
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  network: ws
+  ws-opts:
+    path: /vmess
+    headers: {}
+- name: HK-050
+  type: vmess
+  server: dog-hk.kunlun01dns.com
+  port: 21018
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: yahoo.com
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  flow: xtls-rprx-vision
-- name: GB-006
-  type: ss
-  server: 141.98.101.178
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
+- name: HK-051
+  type: vmess
+  server: dog-sg.kunlun01dns.com
+  port: 21028
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
   udp: true
-- name: GB-007
-  type: ss
-  server: 141.98.101.179
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: GB-008
-  type: ss
-  server: 141.98.101.181
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: GB-009
-  type: ss
-  server: 67.159.56.5
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: ~4HT,}bC@heiRai
-  udp: true
-- name: GB-010
-  type: ss
-  server: 146.70.61.37
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: GB-011
+- name: GB-001
   type: ss
   server: 176.126.194.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: GB-012
-  type: vless
-  server: 82.24.108.121
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: anytype.io
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  flow: xtls-rprx-vision
-- name: GB-013
-  type: vless
-  server: 104.164.82.74
-  port: 443
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: mother-earth.fyi
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-  flow: xtls-rprx-vision
-- name: GB-014
-  type: ss
-  server: 13.40.148.99
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: GB-015
+- name: GB-002
   type: vmess
   server: 176.126.194.33
   port: 11371
@@ -3315,7 +3322,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: GB-016
+- name: GB-003
   type: vless
   server: 176.126.194.25
   port: 52014
@@ -3329,289 +3336,23 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: GB-017
-  type: vless
-  server: node-uk.connectsuite.org
-  port: 8443
-  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
+- name: GB-004
+  type: ss
+  server: 185.122.130.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: node-uk.connectsuite.org
-- name: GB-018
-  type: trojan
-  server: 185.44.76.188
-  port: 443
-  password: 8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5ab3ef0-b4ab-11eb-b65e-1239d0255272
-  udp: true
-  skip-cert-verify: true
-- name: GB-019
-  type: trojan
-  server: 51.195.219.173
-  port: 443
-  password: 789a881d-2338-4fcc-899d-fc85f69ce6b1
-  udp: true
-  skip-cert-verify: true
-  sni: ukt1.sshocean.net
-- name: GB-020
-  type: trojan
-  server: 185.44.76.188
-  port: 443
-  password: 8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239dbv0255272
-  udp: true
-  skip-cert-verify: true
-- name: GB-021
-  type: trojan
-  server: 185.44.76.188
-  port: 443
-  password: 8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272
-  udp: true
-  skip-cert-verify: true
-- name: GB-022
-  type: trojan
-  server: 185.44.76.188
-  port: 443
-  password: 8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11ebf-b65e-1239d0255272
-  udp: true
-  skip-cert-verify: true
-- name: GB-023
-  type: trojan
-  server: 209.97.185.89
-  port: 443
-  password: 4a685948-28d8-4689-9f25-0963e658b540
-  udp: true
-  skip-cert-verify: true
-  sni: termux.com
-- name: GB-024
-  type: trojan
-  server: 54.37.18.204
-  port: 443
-  password: opentunnel.net-english30day
-  udp: true
-  skip-cert-verify: true
-  sni: uplod.ir
-- name: GB-025
-  type: trojan
-  server: uk1.test3.net
-  port: 443
-  password: 07301100-4684-11f0-9ffa-1239d0255272
-  udp: true
-  skip-cert-verify: true
-- name: GB-026
-  type: trojan
-  server: 209.97.185.89
-  port: 443
-  password: ed28fc4c-a39a-420b-9631-e226b7884428
-  udp: true
-  skip-cert-verify: true
-  sni: termux.com
-- name: GB-027
-  type: trojan
-  server: 132.145.51.172
-  port: 443
-  password: 02e653c9-7c93-46a9-999d-11834bd0c577
-  udp: true
-  skip-cert-verify: true
-- name: GB-028
+- name: GB-005
   type: ss
   server: 66.163.117.245
   port: 443
   cipher: chacha20-ietf-poly1305
   password: n87cM0Lv7Y3T
   udp: true
-- name: GB-029
-  type: trojan
-  server: 51.195.219.173
-  port: 443
-  password: 0f5e6d9a-49af-4bc0-b04b-503102382144
-  udp: true
-  skip-cert-verify: true
-  sni: ukt1.sshocean.net
-- name: GB-030
-  type: trojan
-  server: 209.97.185.89
-  port: 443
-  password: ff0cfe57-39fe-4f08-8977-4674fa8b8bdb
-  udp: true
-  skip-cert-verify: true
-  sni: termux.com
-- name: GB-031
-  type: trojan
-  server: 185.44.76.188
-  port: 443
-  password: 8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65ge-1239d0255272
-  udp: true
-  skip-cert-verify: true
-- name: GB-032
-  type: trojan
-  server: 195.54.161.249
-  port: 9443
-  password: d1a4cbb2943e4d27addae29bd449907a
-  udp: true
-  skip-cert-verify: true
-  sni: apple.com
-- name: GB-033
-  type: trojan
-  server: 51.38.65.155
-  port: 443
-  password: 7794ad20-ec7d-11ef-b7be-1239d0255272
-  udp: true
-  skip-cert-verify: true
-  sni: uk1.test3.net
-- name: GB-034
-  type: trojan
-  server: 51.38.65.155
-  port: 443
-  password: 4aca21d0-e787-11ef-9708-1239d0255272
-  udp: true
-  skip-cert-verify: true
-  sni: uk1.test3.net
-- name: GB-035
-  type: trojan
-  server: loving-elf.otter826.click
-  port: 443
-  password: UX82473651
-  udp: true
-  skip-cert-verify: true
-  sni: loving-elf.otter826.click
-- name: GB-036
-  type: trojan
-  server: 172.99.190.180
-  port: 443
-  password: 984e400bf5d541b7b0815913fe0c432a
-  udp: true
-  skip-cert-verify: true
-  sni: bangladeshipatri.com
-- name: GB-037
-  type: trojan
-  server: 185.44.76.188
-  port: 443
-  password: 8697fe6b-1lWNFc1hRmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272
-  udp: true
-  skip-cert-verify: true
-- name: GB-038
-  type: trojan
-  server: 157.245.45.54
-  port: 443
-  password: Q4KnAZDVhc
-  udp: true
-  skip-cert-verify: true
-  sni: uk.justfarazmand.ir
-- name: GB-039
-  type: trojan
-  server: uk1.test3.net
-  port: 443
-  password: 4cc9bb80-1234-11f0-94b6-1239d0255272
-  udp: true
-  skip-cert-verify: true
-- name: GB-040
-  type: trojan
-  server: 51.38.65.155
-  port: 443
-  password: 010bd080-2133-11f0-a064-1239d0255272
-  udp: true
-  skip-cert-verify: true
-  sni: uk1.test3.net
-- name: GB-041
-  type: trojan
-  server: 51.38.65.155
-  port: 443
-  password: 419298f0-bf0c-11ef-bc6c-1239d0255272
-  udp: true
-  skip-cert-verify: true
-  sni: speedtest.net
-- name: GB-042
-  type: trojan
-  server: 172.236.23.54
-  port: 443
-  password: 3bcd9e33-8377-4b32-af33-217158577ff3
-  udp: true
-  skip-cert-verify: true
-  sni: kdlsupport.zendesk.com
-- name: GB-043
-  type: trojan
-  server: 54.37.18.204
-  port: 443
-  password: opentunnel.net-imohammad93
-  udp: true
-  skip-cert-verify: true
-  sni: ukt-2.opensvr.net
-- name: GB-044
-  type: trojan
-  server: 57.129.137.59
-  port: 443
-  password: DdshthlezG
-  udp: true
-  skip-cert-verify: true
-  sni: us1.wxgqlfx.vip
-- name: GB-045
-  type: trojan
-  server: 51.38.65.155
-  port: 443
-  password: ee3eeb70-c85c-11ef-a0ab-1239d0255272
-  udp: true
-  skip-cert-verify: true
-  sni: uk1.test3.net
-- name: GB-046
-  type: vless
-  server: 87.82.61.115
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: GB-047
-  type: trojan
-  server: uk1.test3.net
-  port: 443
-  password: fa222870-0a7d-11f0-99af-1239d0255272
-  udp: true
-  skip-cert-verify: true
-- name: GB-048
-  type: trojan
-  server: uk1.test3.net
-  port: 443
-  password: 823fb040-ec7d-11ef-97dd-1239d0255272
-  udp: true
-  skip-cert-verify: true
-- name: GB-049
-  type: trojan
-  server: 185.49.34.93
-  port: 443
-  password: ASoZeIVwzX4w4wxwig
-  udp: true
-  skip-cert-verify: true
-- name: GB-050
-  type: trojan
-  server: 185.49.34.71
-  port: 443
-  password: ASoZeIVwzX4w4wxwig
-  udp: true
-  skip-cert-verify: true
-- name: GB-051
-  type: trojan
-  server: uk-1.tr202607.com
-  port: 443
-  password: LSS6HLnp7IeEEJUcox
-  udp: true
-  skip-cert-verify: true
-- name: GB-052
-  type: trojan
-  server: uk-1.tr202605.com
-  port: 443
-  password: ASoZeIVwzX4w4wxwig
-  udp: true
-  skip-cert-verify: true
-- name: GB-053
+- name: GB-006
   type: vmess
-  server: 82.153.62.8
+  server: 142.202.51.42
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -3620,14 +3361,42 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: GB-054
+- name: GB-007
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: GB-008
+  type: ss
+  server: 141.98.101.179
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: GB-009
+  type: ss
+  server: 141.98.101.181
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: GB-010
+  type: ss
+  server: 13.40.148.99
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: GB-011
   type: ss
   server: 18.169.167.139
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   udp: true
-- name: GB-055
+- name: GB-012
   type: vless
   server: 149.7.16.32
   port: 52014
@@ -3641,7 +3410,387 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
+- name: GB-013
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  udp: true
+- name: GB-014
+  type: vless
+  server: 82.39.171.12
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: yahoo.com
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  flow: xtls-rprx-vision
+- name: GB-015
+  type: vless
+  server: 104.164.82.74
+  port: 443
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: mother-earth.fyi
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  flow: xtls-rprx-vision
+- name: GB-016
+  type: vless
+  server: 82.24.108.121
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: anytype.io
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  flow: xtls-rprx-vision
+- name: GB-017
+  type: ss
+  server: 146.70.61.37
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: GB-018
+  type: ss
+  server: 67.159.56.5
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: ~4HT,}bC@heiRai
+  udp: true
+- name: GB-019
+  type: vless
+  server: node-uk.connectsuite.org
+  port: 8443
+  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: node-uk.connectsuite.org
+- name: GB-020
+  type: trojan
+  server: 185.44.76.188
+  port: 443
+  password: 8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5ab3ef0-b4ab-11eb-b65e-1239d0255272
+  udp: true
+  skip-cert-verify: true
+- name: GB-021
+  type: trojan
+  server: 185.44.76.188
+  port: 443
+  password: 8697fe6b-1lWNFc1hRmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272
+  udp: true
+  skip-cert-verify: true
+- name: GB-022
+  type: trojan
+  server: 209.97.185.89
+  port: 443
+  password: ed28fc4c-a39a-420b-9631-e226b7884428
+  udp: true
+  skip-cert-verify: true
+  sni: termux.com
+- name: GB-023
+  type: trojan
+  server: 209.97.185.89
+  port: 443
+  password: 4a685948-28d8-4689-9f25-0963e658b540
+  udp: true
+  skip-cert-verify: true
+  sni: termux.com
+- name: GB-024
+  type: trojan
+  server: 172.99.190.180
+  port: 443
+  password: 984e400bf5d541b7b0815913fe0c432a
+  udp: true
+  skip-cert-verify: true
+  sni: bangladeshipatri.com
+- name: GB-025
+  type: trojan
+  server: 157.245.45.54
+  port: 443
+  password: Q4KnAZDVhc
+  udp: true
+  skip-cert-verify: true
+  sni: uk.justfarazmand.ir
+- name: GB-026
+  type: trojan
+  server: 172.236.23.54
+  port: 443
+  password: 3bcd9e33-8377-4b32-af33-217158577ff3
+  udp: true
+  skip-cert-verify: true
+  sni: kdlsupport.zendesk.com
+- name: GB-027
+  type: trojan
+  server: 185.44.76.188
+  port: 443
+  password: 8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65ge-1239d0255272
+  udp: true
+  skip-cert-verify: true
+- name: GB-028
+  type: trojan
+  server: 185.44.76.188
+  port: 443
+  password: 8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11ebf-b65e-1239d0255272
+  udp: true
+  skip-cert-verify: true
+- name: GB-029
+  type: trojan
+  server: 185.44.76.188
+  port: 443
+  password: 8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272
+  udp: true
+  skip-cert-verify: true
+- name: GB-030
+  type: vless
+  server: 87.82.61.115
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: GB-031
+  type: trojan
+  server: 209.97.185.89
+  port: 443
+  password: ff0cfe57-39fe-4f08-8977-4674fa8b8bdb
+  udp: true
+  skip-cert-verify: true
+  sni: termux.com
+- name: GB-032
+  type: trojan
+  server: 185.44.76.188
+  port: 443
+  password: 8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239dbv0255272
+  udp: true
+  skip-cert-verify: true
+- name: GB-033
+  type: trojan
+  server: 195.54.161.249
+  port: 9443
+  password: d1a4cbb2943e4d27addae29bd449907a
+  udp: true
+  skip-cert-verify: true
+  sni: apple.com
+- name: GB-034
+  type: trojan
+  server: loving-elf.otter826.click
+  port: 443
+  password: UX82473651
+  udp: true
+  skip-cert-verify: true
+  sni: loving-elf.otter826.click
+- name: GB-035
+  type: trojan
+  server: 54.37.18.204
+  port: 443
+  password: opentunnel.net-english30day
+  udp: true
+  skip-cert-verify: true
+  sni: uplod.ir
+- name: GB-036
+  type: vmess
+  server: 82.153.62.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: GB-037
+  type: trojan
+  server: 54.37.18.204
+  port: 443
+  password: opentunnel.net-imohammad93
+  udp: true
+  skip-cert-verify: true
+  sni: ukt-2.opensvr.net
+- name: GB-038
+  type: trojan
+  server: 57.129.137.59
+  port: 443
+  password: DdshthlezG
+  udp: true
+  skip-cert-verify: true
+  sni: us1.wxgqlfx.vip
+- name: GB-039
+  type: trojan
+  server: 132.145.51.172
+  port: 443
+  password: 02e653c9-7c93-46a9-999d-11834bd0c577
+  udp: true
+  skip-cert-verify: true
+- name: GB-040
+  type: trojan
+  server: 51.195.219.173
+  port: 443
+  password: 0f5e6d9a-49af-4bc0-b04b-503102382144
+  udp: true
+  skip-cert-verify: true
+  sni: ukt1.sshocean.net
+- name: GB-041
+  type: trojan
+  server: uk1.test3.net
+  port: 443
+  password: 823fb040-ec7d-11ef-97dd-1239d0255272
+  udp: true
+  skip-cert-verify: true
+- name: GB-042
+  type: trojan
+  server: 51.195.219.173
+  port: 443
+  password: 789a881d-2338-4fcc-899d-fc85f69ce6b1
+  udp: true
+  skip-cert-verify: true
+  sni: ukt1.sshocean.net
+- name: GB-043
+  type: trojan
+  server: uk1.test3.net
+  port: 443
+  password: 4cc9bb80-1234-11f0-94b6-1239d0255272
+  udp: true
+  skip-cert-verify: true
+- name: GB-044
+  type: trojan
+  server: 51.38.65.155
+  port: 443
+  password: ee3eeb70-c85c-11ef-a0ab-1239d0255272
+  udp: true
+  skip-cert-verify: true
+  sni: uk1.test3.net
+- name: GB-045
+  type: trojan
+  server: 51.38.65.155
+  port: 443
+  password: 010bd080-2133-11f0-a064-1239d0255272
+  udp: true
+  skip-cert-verify: true
+  sni: uk1.test3.net
+- name: GB-046
+  type: trojan
+  server: 51.38.65.155
+  port: 443
+  password: 7794ad20-ec7d-11ef-b7be-1239d0255272
+  udp: true
+  skip-cert-verify: true
+  sni: uk1.test3.net
+- name: GB-047
+  type: trojan
+  server: 185.49.34.93
+  port: 443
+  password: ASoZeIVwzX4w4wxwig
+  udp: true
+  skip-cert-verify: true
+- name: GB-048
+  type: trojan
+  server: uk1.test3.net
+  port: 443
+  password: fa222870-0a7d-11f0-99af-1239d0255272
+  udp: true
+  skip-cert-verify: true
+- name: GB-049
+  type: trojan
+  server: 51.38.65.155
+  port: 443
+  password: 4aca21d0-e787-11ef-9708-1239d0255272
+  udp: true
+  skip-cert-verify: true
+  sni: uk1.test3.net
+- name: GB-050
+  type: trojan
+  server: 51.38.65.155
+  port: 443
+  password: 419298f0-bf0c-11ef-bc6c-1239d0255272
+  udp: true
+  skip-cert-verify: true
+  sni: speedtest.net
+- name: GB-051
+  type: trojan
+  server: uk1.test3.net
+  port: 443
+  password: 07301100-4684-11f0-9ffa-1239d0255272
+  udp: true
+  skip-cert-verify: true
+- name: GB-052
+  type: trojan
+  server: 185.49.34.71
+  port: 443
+  password: ASoZeIVwzX4w4wxwig
+  udp: true
+  skip-cert-verify: true
+- name: GB-053
+  type: trojan
+  server: uk-1.tr202605.com
+  port: 443
+  password: ASoZeIVwzX4w4wxwig
+  udp: true
+  skip-cert-verify: true
+- name: GB-054
+  type: trojan
+  server: uk-1.tr202607.com
+  port: 443
+  password: LSS6HLnp7IeEEJUcox
+  udp: true
+  skip-cert-verify: true
+- name: GB-055
+  type: ss
+  server: 198.244.202.215
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: GB-056
+  type: ss
+  server: 18.175.134.222
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: GB-057
+  type: vmess
+  server: 57.129.132.223
+  port: 80
+  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: google.com
 - name: DE-001
+  type: ss
+  server: 91.219.23.181
+  port: 34011
+  cipher: chacha20-ietf-poly1305
+  password: DADe5wu9773K2MRAFuJ61C
+  udp: true
+- name: DE-002
   type: vless
   server: s4.ir-learn.com
   port: 443
@@ -3656,48 +3805,7 @@ proxies:
     path: /Cpanel/api/logs/key=65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef
     headers:
       Host: s4.ir-learn.com
-- name: DE-002
-  type: ss
-  server: 91.219.23.181
-  port: 34011
-  cipher: chacha20-ietf-poly1305
-  password: DADe5wu9773K2MRAFuJ61C
-  udp: true
 - name: DE-003
-  type: vless
-  server: 9.247.23.209
-  port: 443
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: mother-earth.fyi
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-  flow: xtls-rprx-vision
-- name: DE-004
-  type: vmess
-  server: 193.108.119.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: DE-005
-  type: vmess
-  server: 152.233.20.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: DE-006
   type: vmess
   server: 193.108.117.61
   port: 1270
@@ -3708,30 +3816,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: DE-007
-  type: vless
-  server: uuyjnfbv.localip.ir
-  port: 2087
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: uuyjnfbv.localip.ir
-- name: DE-008
-  type: vless
-  server: 83.243.86.189
+- name: DE-004
+  type: ss
+  server: 139.162.177.117
   port: 443
-  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+  cipher: xchacha20-ietf-poly1305
+  password: 51orupeuajr3e7jf
   udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.tradingview.com
-  reality-opts:
-    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
-    short-id: 3d6eb45b18abfd6a
-- name: DE-009
+- name: DE-005
   type: trojan
   server: 217.217.222.230
   port: 20003
@@ -3739,9 +3831,47 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: hk.catxstar.com
-- name: DE-010
+- name: DE-006
   type: vless
-  server: 151.245.74.121
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: kuruish.org
+- name: DE-007
+  type: vless
+  server: 31.59.169.9
+  port: 8443
+  uuid: 5b422ca3-79c1-489e-bf54-f9cfa937749d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: de1.seliora.ru
+  reality-opts:
+    public-key: 5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8
+    short-id: 7f3a9c1e5b8d2460
+  flow: xtls-rprx-vision
+- name: DE-008
+  type: vless
+  server: 95.177.109.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: DE-009
+  type: vless
+  server: 170.62.194.102
   port: 443
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
   udp: true
@@ -3753,27 +3883,65 @@ proxies:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: eb3f70d5c2adb308
   flow: xtls-rprx-vision
-- name: DE-011
+- name: DE-010
   type: vless
-  server: 91.107.188.129
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 95.177.109.35
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
   client-fingerprint: chrome
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers: {}
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: DE-011
+  type: vmess
+  server: 193.108.119.87
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
 - name: DE-012
+  type: vless
+  server: 151.241.173.174
+  port: 443
+  uuid: 188d6799-e350-489d-929a-9a598fdf187f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.apple.com
+  reality-opts:
+    public-key: z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU
+    short-id: e868a1491c7bbafe
+  flow: xtls-rprx-vision
+- name: DE-013
+  type: vless
+  server: 82.118.19.153
+  port: 443
+  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
+    short-id: 670ed9f350bd8ee0
+  flow: xtls-rprx-vision
+- name: DE-014
   type: vless
   server: 159.195.207.238
   port: 49313
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
   udp: true
-- name: DE-013
+- name: DE-015
   type: vless
   server: 91.107.169.224
   port: 2083
@@ -3788,33 +3956,43 @@ proxies:
     path: /
     headers:
       Host: kala.taghvimtime.ir
-- name: DE-014
+- name: DE-016
   type: vless
-  server: 185.125.50.21
-  port: 2096
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  server: 91.107.175.106
+  port: 443
+  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
   udp: true
   tls: true
   skip-cert-verify: true
   client-fingerprint: chrome
-  servername: st3b6e5.rumedia-cdn.com
-  network: ws
-  ws-opts:
-    path: /cdn/v3/live
-    headers:
-      Host: st3b6e5.rumedia-cdn.com
-- name: DE-015
+  servername: 24c-48cf-8-de-d.vitaminp.ir
+  flow: xtls-rprx-vision
+- name: DE-017
   type: vless
-  server: 191.217.215.186
-  port: 2053
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  server: 91.107.161.63
+  port: 443
+  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
   udp: true
   tls: true
   skip-cert-verify: true
-  client-fingerprint: firefox
-  servername: 191.217.215.186
+  client-fingerprint: chrome
+  servername: 24c-48cf-8-de-d.vitaminp.ir
   flow: xtls-rprx-vision
-- name: DE-016
+- name: DE-018
+  type: vless
+  server: 91.107.188.129
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers: {}
+- name: DE-019
   type: vless
   server: 78.47.57.251
   port: 443
@@ -3828,50 +4006,7 @@ proxies:
     public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
     short-id: a7eaa85e1caf87f3
   flow: xtls-rprx-vision
-- name: DE-017
-  type: vless
-  server: 24c-48cf-8-de-d.vitaminp.ir
-  port: 443
-  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: 24c-48cf-8-de-d.vitaminp.ir
-  flow: xtls-rprx-vision
-- name: DE-018
-  type: vless
-  server: ov-germany1.09vpn.com
-  port: 80
-  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
-  udp: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: OV-Germany1.09vpn.com
-- name: DE-019
-  type: ss
-  server: 57.129.113.16
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  udp: true
 - name: DE-020
-  type: vless
-  server: 191.217.215.228
-  port: 2096
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: st3b6e5.rumedia-cdn.com
-  network: ws
-  ws-opts:
-    path: /cdn/v3/live
-    headers: {}
-- name: DE-021
   type: vless
   server: 31.77.10.49
   port: 443
@@ -3885,137 +4020,7 @@ proxies:
     public-key: Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE
     short-id: b7f1063a40
   flow: xtls-rprx-vision
-- name: DE-022
-  type: vless
-  server: 31.59.169.9
-  port: 8443
-  uuid: 5b422ca3-79c1-489e-bf54-f9cfa937749d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: de1.seliora.ru
-  reality-opts:
-    public-key: 5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8
-    short-id: 7f3a9c1e5b8d2460
-  flow: xtls-rprx-vision
-- name: DE-023
-  type: vless
-  server: 91.107.175.106
-  port: 443
-  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: 24c-48cf-8-de-d.vitaminp.ir
-  flow: xtls-rprx-vision
-- name: DE-024
-  type: vless
-  server: 91.107.161.63
-  port: 443
-  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: 24c-48cf-8-de-d.vitaminp.ir
-  flow: xtls-rprx-vision
-- name: DE-025
-  type: vless
-  server: 91.238.123.35
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: 8d3887t.nl25.h1clayd.shop
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-- name: DE-026
-  type: vless
-  server: 194.77.69.247
-  port: 443
-  uuid: d3ef4b75-1bd6-4e0f-9c85-f30acd846006
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  servername: de11.hagrid-connected.com
-  flow: xtls-rprx-vision
-- name: DE-027
-  type: vless
-  server: 95.177.109.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: random
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: DE-028
-  type: vless
-  server: 170.62.194.102
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: anytype.io
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  flow: xtls-rprx-vision
-- name: DE-029
-  type: vless
-  server: 151.241.173.174
-  port: 443
-  uuid: 188d6799-e350-489d-929a-9a598fdf187f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.apple.com
-  reality-opts:
-    public-key: z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU
-    short-id: e868a1491c7bbafe
-  flow: xtls-rprx-vision
-- name: DE-030
-  type: vless
-  server: 50.117.15.225
-  port: 443
-  uuid: 67eb6b17-7797-4ded-bf52-423c4c5f6cbd
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.foxsports.com
-  reality-opts:
-    public-key: G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY
-    short-id: 91af08b1ce1f
-  flow: xtls-rprx-vision
-- name: DE-031
-  type: vless
-  server: 170.62.194.101
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: anytype.io
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  flow: xtls-rprx-vision
-- name: DE-032
+- name: DE-021
   type: vless
   server: 45.129.242.56
   port: 443
@@ -4029,21 +4034,32 @@ proxies:
     public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
     short-id: abcdef
   flow: xtls-rprx-vision
-- name: DE-033
+- name: DE-022
   type: vless
-  server: 91.98.98.152
+  server: 24c-48cf-8-de-d.vitaminp.ir
   port: 443
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
+  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
   udp: true
   tls: true
   skip-cert-verify: true
   client-fingerprint: chrome
-  servername: www.asus.com
-  reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: 158e0d07275f5969
+  servername: 24c-48cf-8-de-d.vitaminp.ir
   flow: xtls-rprx-vision
-- name: DE-034
+- name: DE-023
+  type: vless
+  server: 170.62.194.101
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: anytype.io
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  flow: xtls-rprx-vision
+- name: DE-024
   type: vless
   server: 151.241.173.79
   port: 443
@@ -4057,119 +4073,7 @@ proxies:
     public-key: 2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw
     short-id: c0129ed0f372d951
   flow: xtls-rprx-vision
-- name: DE-035
-  type: vless
-  server: 187.55.163.227
-  port: 443
-  uuid: e819b866-a00e-4880-9186-8051e5c0030d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: northfield-photo.shop
-  reality-opts:
-    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
-    short-id: 2d68a3ea032368b8
-  flow: xtls-rprx-vision
-- name: DE-036
-  type: vless
-  server: 82.118.19.153
-  port: 443
-  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
-    short-id: 670ed9f350bd8ee0
-  flow: xtls-rprx-vision
-- name: DE-037
-  type: vless
-  server: 95.177.109.35
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: DE-038
-  type: vless
-  server: 35752dr.es1.hopnode.icu
-  port: 25330
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: 35752dr.es1.hopnode.icu
-  reality-opts:
-    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
-    short-id: d5ecb7f638c7d229
-  flow: xtls-rprx-vision
-- name: DE-039
-  type: ss
-  server: 145.79.177.201
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: DE-040
-  type: hysteria2
-  server: 179.61.138.145
-  port: 36264
-  password: vpNJEY
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-- name: DE-041
-  type: vless
-  server: 169.40.37.218
-  port: 25330
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: 35752dr.es1.hopnode.icu
-  reality-opts:
-    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
-    short-id: d5ecb7f638c7d229
-  flow: xtls-rprx-vision
-- name: DE-042
-  type: vless
-  server: 153.56.229.45
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: db66aft.ch1.h1clayd.click
-  reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-    short-id: 8e80a263986b5eac
-- name: DE-043
-  type: vless
-  server: 179.254.166.8
-  port: 443
-  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  servername: rankbackoff.cleanfoodshop.org
-  network: grpc
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-- name: DE-044
+- name: DE-025
   type: vless
   server: 194.238.79.86
   port: 443
@@ -4185,21 +4089,72 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 5b79e8a94241
-- name: DE-045
-  type: ss
-  server: 185.176.204.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: DE-026
+  type: vless
+  server: 83.243.86.189
+  port: 443
+  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
   udp: true
-- name: DE-046
-  type: ss
-  server: 151.242.31.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.tradingview.com
+  reality-opts:
+    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
+    short-id: 3d6eb45b18abfd6a
+- name: DE-027
+  type: vless
+  server: 9.247.23.209
+  port: 443
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
   udp: true
-- name: DE-047
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: mother-earth.fyi
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  flow: xtls-rprx-vision
+- name: DE-028
+  type: vless
+  server: 191.217.215.186
+  port: 2053
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  servername: 191.217.215.186
+  flow: xtls-rprx-vision
+- name: DE-029
+  type: vless
+  server: 179.254.166.8
+  port: 443
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  servername: rankbackoff.cleanfoodshop.org
+  network: grpc
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+- name: DE-030
+  type: vless
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: st3b6e5.rumedia-cdn.com
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+    headers: {}
+- name: DE-031
   type: vless
   server: 179.254.166.7
   port: 443
@@ -4212,246 +4167,248 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-- name: DE-048
-  type: ss
-  server: 139.162.177.117
-  port: 443
-  cipher: xchacha20-ietf-poly1305
-  password: 51orupeuajr3e7jf
-  udp: true
-- name: DE-049
+- name: DE-032
   type: vless
-  server: 179.254.115.111
+  server: 91.98.98.152
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
   udp: true
   tls: true
   skip-cert-verify: true
   client-fingerprint: chrome
-  servername: 04535dt.us8.h1clayd.click
+  servername: www.asus.com
   reality-opts:
-    public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
-    short-id: ba2a3dce62b99092
+    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
+    short-id: 158e0d07275f5969
+  flow: xtls-rprx-vision
+- name: DE-033
+  type: vless
+  server: voucherportal.cleanfoodshop.org
+  port: 443
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: voucherportal.cleanfoodshop.org
+  network: ws
+  ws-opts:
+    path: /media/ws/
+    headers: {}
+- name: DE-034
+  type: vless
+  server: 194.77.69.247
+  port: 443
+  uuid: d3ef4b75-1bd6-4e0f-9c85-f30acd846006
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  servername: de11.hagrid-connected.com
+  flow: xtls-rprx-vision
+- name: DE-035
+  type: vless
+  server: 151.245.74.121
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: anytype.io
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  flow: xtls-rprx-vision
+- name: DE-036
+  type: vless
+  server: 185.125.50.21
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: st3b6e5.rumedia-cdn.com
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: st3b6e5.rumedia-cdn.com
+- name: DE-037
+  type: vmess
+  server: 152.233.20.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: DE-038
+  type: vless
+  server: uuyjnfbv.localip.ir
+  port: 2087
+  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: uuyjnfbv.localip.ir
+- name: DE-039
+  type: ss
+  server: 57.129.113.16
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  udp: true
+- name: DE-040
+  type: vless
+  server: 50.117.15.225
+  port: 443
+  uuid: 67eb6b17-7797-4ded-bf52-423c4c5f6cbd
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.foxsports.com
+  reality-opts:
+    public-key: G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY
+    short-id: 91af08b1ce1f
+  flow: xtls-rprx-vision
+- name: DE-041
+  type: vless
+  server: 153.56.229.45
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: db66aft.ch1.h1clayd.click
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: 8e80a263986b5eac
+- name: DE-042
+  type: vless
+  server: r4rer3.iddns.ir
+  port: 2087
+  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: r4rer3.iddns.ir
+- name: DE-043
+  type: vless
+  server: 85.117.240.159
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: 6d0d3ct.se5.h1clayd.shop
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- name: DE-044
+  type: vless
+  server: 91.238.123.35
+  port: 443
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: 8d3887t.nl25.h1clayd.shop
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+- name: DE-045
+  type: vless
+  server: 187.55.163.227
+  port: 443
+  uuid: e819b866-a00e-4880-9186-8051e5c0030d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: northfield-photo.shop
+  reality-opts:
+    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
+    short-id: 2d68a3ea032368b8
+  flow: xtls-rprx-vision
+- name: DE-046
+  type: vless
+  server: 35752dr.es1.hopnode.icu
+  port: 25330
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: 35752dr.es1.hopnode.icu
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+  flow: xtls-rprx-vision
+- name: DE-047
+  type: vless
+  server: 169.40.37.218
+  port: 25330
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: 35752dr.es1.hopnode.icu
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+  flow: xtls-rprx-vision
+- name: DE-048
+  type: ss
+  server: 145.79.177.201
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: DE-049
+  type: vless
+  server: 179.254.166.6
+  port: 443
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: voucherportal.cleanfoodshop.org
+  network: grpc
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
 - name: DE-050
-  type: trojan
-  server: 217.79.184.76
-  port: 443
-  password: 41bec492-cd79-4b57-9a15-7d2bb00fcfca
+  type: ss
+  server: 185.176.204.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  skip-cert-verify: true
-  sni: 18-140-66-207.nhost.00cdn.com
 - name: DE-051
-  type: trojan
-  server: 193.108.119.134
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  type: ss
+  server: 151.242.31.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  skip-cert-verify: true
-  sni: api.iloverussia2026.com
 - name: DE-052
-  type: trojan
-  server: 38.54.13.189
-  port: 443
-  password: lhvfOzkRQqNd9cLDwpryrAkFGgqzlZR9Fi
-  udp: true
-  skip-cert-verify: true
-- name: DE-053
-  type: trojan
-  server: 193.108.119.15
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  udp: true
-  skip-cert-verify: true
-  sni: courses.iloverussia2026.com
-- name: DE-054
-  type: trojan
-  server: 5.75.152.12
-  port: 443
-  password: d76294c5-a31f-408d-ba0b-89880107cab5
-  udp: true
-  skip-cert-verify: true
-- name: DE-055
   type: ss
   server: 158.173.140.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: DE-056
-  type: trojan
-  server: 152.53.138.238
-  port: 443
-  password: '1234567890'
-  udp: true
-  skip-cert-verify: true
-  sni: kfm-bn0.pages.dev
-- name: DE-057
-  type: trojan
-  server: 164.90.184.155
-  port: 443
-  password: 61c1c1fd-31f8-4484-919e-0c8d202ffb76
-  udp: true
-  skip-cert-verify: true
-  sni: plan9sim.online
-- name: DE-058
-  type: trojan
-  server: 5.75.134.43
-  port: 443
-  password: d5dfe9aa-2ce1-4d0a-b397-1804fa660018
-  udp: true
-  skip-cert-verify: true
-  sni: blg.internetazad.pro
-- name: DE-059
-  type: trojan
-  server: 152.53.228.86
-  port: 443
-  password: '1234567890'
-  udp: true
-  skip-cert-verify: true
-  sni: kfm-bn0.pages.dev
-- name: DE-060
-  type: trojan
-  server: 5.175.249.117
-  port: 443
-  password: dkp96mJVuj
-  udp: true
-  skip-cert-verify: true
-  sni: google.com
-- name: DE-061
-  type: trojan
-  server: 139.162.158.172
-  port: 443
-  password: 665c944d-047d-4659-80d5-3eaac70241a9
-  udp: true
-  skip-cert-verify: true
-  sni: de2-full.privateip.net
-- name: DE-062
-  type: trojan
-  server: 146.103.42.112
-  port: 443
-  password: 807248b3ad214e8ce1ace68cb2080851
-  udp: true
-  skip-cert-verify: true
-  sni: cdn-edge-eu-Germany-probe02.cdn-status.info
-- name: DE-063
-  type: trojan
-  server: 193.108.119.193
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  udp: true
-  skip-cert-verify: true
-  sni: resources.iloverussia2026.com
-- name: DE-064
-  type: trojan
-  server: 51.38.99.96
-  port: 443
-  password: b8808043-6566-4923-9195-e66bfb553d57
-  udp: true
-  skip-cert-verify: true
-  sni: ba24.ir
-- name: DE-065
-  type: trojan
-  server: 5.175.249.117
-  port: 443
-  password: CH1uIwV42k
-  udp: true
-  skip-cert-verify: true
-  sni: google.com
-- name: DE-066
-  type: trojan
-  server: 178.63.244.9
-  port: 443
-  password: fsoOufuTGmSKzRDaAwAbww
-  udp: true
-  skip-cert-verify: true
-- name: DE-067
-  type: trojan
-  server: 91.107.187.135
-  port: 443
-  password: T-me-DarkVPNpro
-  udp: true
-  skip-cert-verify: true
-  sni: iranserver.com
-- name: DE-068
-  type: trojan
-  server: nl42.x8lab.org
-  port: 9443
-  password: rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n
-  udp: true
-  skip-cert-verify: true
-  sni: patch.8ipgames.net
-- name: DE-069
-  type: trojan
-  server: 5.175.249.117
-  port: 443
-  password: VLThRIbxgb
-  udp: true
-  skip-cert-verify: true
-  sni: google.com
-- name: DE-070
-  type: trojan
-  server: 141.95.74.53
-  port: 443
-  password: d6cbceb1-901e-44e1-b68e-0199063eb35f
-  udp: true
-  skip-cert-verify: true
-  sni: google.com.progt.cf
-- name: DE-071
-  type: trojan
-  server: 202.61.195.167
-  port: 443
-  password: '1234567890'
-  udp: true
-  skip-cert-verify: true
-  sni: kfm-bn0.pages.dev
-- name: DE-072
-  type: trojan
-  server: 178.105.168.171
-  port: 2123
-  password: qV2wW+mxlLFpREM4sw4LOInVEWufCl55nkhIulUTwyI=
-  udp: true
-  skip-cert-verify: true
-  sni: qapartners.sec.samsung.com
-- name: DE-073
-  type: trojan
-  server: 5.175.249.117
-  port: 443
-  password: rmVQOJ9JPo
-  udp: true
-  skip-cert-verify: true
-  sni: google.com
-- name: DE-074
-  type: trojan
-  server: 164.90.184.155
-  port: 443
-  password: a13c9b23-d8c4-48d4-a4ed-af27113c7674
-  udp: true
-  skip-cert-verify: true
-  sni: plan9sim.online
-- name: DE-075
-  type: trojan
-  server: 5.175.249.117
-  port: 443
-  password: nUno1d0iab
-  udp: true
-  skip-cert-verify: true
-- name: DE-076
-  type: trojan
-  server: m1.mincreaft.com
-  port: 5443
-  password: NxYNjE7a5zyVX9to345Q-_EUZ9WRqoQ6
-  udp: true
-  skip-cert-verify: true
-  sni: m1.mincreaft.com
-- name: DE-077
-  type: trojan
-  server: 178.105.168.171
-  port: 2123
-  password: qV2wW mxlLFpREM4sw4LOInVEWufCl55nkhIulUTwyI=
-  udp: true
-  skip-cert-verify: true
-  sni: qapartners.sec.samsung.com
-- name: DE-078
+- name: DE-053
   type: vless
   server: 45.86.158.235
   port: 443
@@ -4467,27 +4424,184 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 204adda7e3da
-- name: DE-079
-  type: trojan
-  server: 193.8.169.93
-  port: 443
-  password: ASoZeIVwzX4w4wxwig
-  udp: true
-  skip-cert-verify: true
-- name: DE-080
+- name: DE-054
   type: vless
-  server: toolymusic.pcsfolder.ir
-  port: 54801
-  uuid: 93c9d2a7-b277-15b7-f7b5-2f7bd4671fba
+  server: 179.254.115.111
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
   skip-cert-verify: true
-  client-fingerprint: firefox
-  servername: www.telewebion.ir
+  client-fingerprint: chrome
+  servername: 04535dt.us8.h1clayd.click
   reality-opts:
-    public-key: _smP2DagpmFYrm52Q2YekfWUQ9yjKO6peKWCb9d1jWo
-    short-id: 8dcc0808
-- name: DE-081
+    public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
+    short-id: ba2a3dce62b99092
+- name: DE-055
+  type: trojan
+  server: 38.54.13.189
+  port: 443
+  password: lhvfOzkRQqNd9cLDwpryrAkFGgqzlZR9Fi
+  udp: true
+  skip-cert-verify: true
+- name: DE-056
+  type: trojan
+  server: 217.79.184.76
+  port: 443
+  password: 41bec492-cd79-4b57-9a15-7d2bb00fcfca
+  udp: true
+  skip-cert-verify: true
+  sni: 18-140-66-207.nhost.00cdn.com
+- name: DE-057
+  type: trojan
+  server: 193.108.119.193
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  udp: true
+  skip-cert-verify: true
+  sni: resources.iloverussia2026.com
+- name: DE-058
+  type: trojan
+  server: 139.162.158.172
+  port: 443
+  password: 665c944d-047d-4659-80d5-3eaac70241a9
+  udp: true
+  skip-cert-verify: true
+  sni: de2-full.privateip.net
+- name: DE-059
+  type: trojan
+  server: 164.90.184.155
+  port: 443
+  password: a13c9b23-d8c4-48d4-a4ed-af27113c7674
+  udp: true
+  skip-cert-verify: true
+  sni: plan9sim.online
+- name: DE-060
+  type: trojan
+  server: 5.75.152.12
+  port: 443
+  password: d76294c5-a31f-408d-ba0b-89880107cab5
+  udp: true
+  skip-cert-verify: true
+- name: DE-061
+  type: trojan
+  server: 5.175.249.117
+  port: 443
+  password: VLThRIbxgb
+  udp: true
+  skip-cert-verify: true
+  sni: google.com
+- name: DE-062
+  type: trojan
+  server: 193.108.119.15
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  udp: true
+  skip-cert-verify: true
+  sni: courses.iloverussia2026.com
+- name: DE-063
+  type: trojan
+  server: 178.63.244.9
+  port: 443
+  password: fsoOufuTGmSKzRDaAwAbww
+  udp: true
+  skip-cert-verify: true
+- name: DE-064
+  type: trojan
+  server: 5.175.249.117
+  port: 443
+  password: nUno1d0iab
+  udp: true
+  skip-cert-verify: true
+- name: DE-065
+  type: trojan
+  server: 5.175.249.117
+  port: 443
+  password: dkp96mJVuj
+  udp: true
+  skip-cert-verify: true
+  sni: google.com
+- name: DE-066
+  type: trojan
+  server: 5.175.249.117
+  port: 443
+  password: rmVQOJ9JPo
+  udp: true
+  skip-cert-verify: true
+  sni: google.com
+- name: DE-067
+  type: trojan
+  server: 5.75.134.43
+  port: 443
+  password: d5dfe9aa-2ce1-4d0a-b397-1804fa660018
+  udp: true
+  skip-cert-verify: true
+  sni: blg.internetazad.pro
+- name: DE-068
+  type: trojan
+  server: 152.53.228.86
+  port: 443
+  password: '1234567890'
+  udp: true
+  skip-cert-verify: true
+  sni: kfm-bn0.pages.dev
+- name: DE-069
+  type: trojan
+  server: 91.107.187.135
+  port: 443
+  password: T-me-DarkVPNpro
+  udp: true
+  skip-cert-verify: true
+  sni: iranserver.com
+- name: DE-070
+  type: trojan
+  server: 193.108.119.134
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  udp: true
+  skip-cert-verify: true
+  sni: api.iloverussia2026.com
+- name: DE-071
+  type: trojan
+  server: 152.53.138.238
+  port: 443
+  password: '1234567890'
+  udp: true
+  skip-cert-verify: true
+  sni: kfm-bn0.pages.dev
+- name: DE-072
+  type: trojan
+  server: 164.90.184.155
+  port: 443
+  password: 61c1c1fd-31f8-4484-919e-0c8d202ffb76
+  udp: true
+  skip-cert-verify: true
+  sni: plan9sim.online
+- name: DE-073
+  type: trojan
+  server: nl42.x8lab.org
+  port: 9443
+  password: rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n
+  udp: true
+  skip-cert-verify: true
+  sni: patch.8ipgames.net
+- name: DE-074
+  type: trojan
+  server: 5.175.249.117
+  port: 443
+  password: CH1uIwV42k
+  udp: true
+  skip-cert-verify: true
+  sni: google.com
+- name: DE-075
+  type: trojan
+  server: 178.105.168.171
+  port: 2123
+  password: qV2wW+mxlLFpREM4sw4LOInVEWufCl55nkhIulUTwyI=
+  udp: true
+  skip-cert-verify: true
+  sni: qapartners.sec.samsung.com
+- name: DE-076
   type: vless
   server: 178.208.186.7
   port: 52014
@@ -4501,20 +4615,62 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
+- name: DE-077
+  type: trojan
+  server: 202.61.195.167
+  port: 443
+  password: '1234567890'
+  udp: true
+  skip-cert-verify: true
+  sni: kfm-bn0.pages.dev
+- name: DE-078
+  type: trojan
+  server: 178.105.168.171
+  port: 2123
+  password: qV2wW mxlLFpREM4sw4LOInVEWufCl55nkhIulUTwyI=
+  udp: true
+  skip-cert-verify: true
+  sni: qapartners.sec.samsung.com
+- name: DE-079
+  type: trojan
+  server: 51.38.99.96
+  port: 443
+  password: b8808043-6566-4923-9195-e66bfb553d57
+  udp: true
+  skip-cert-verify: true
+  sni: ba24.ir
+- name: DE-080
+  type: trojan
+  server: 141.95.74.53
+  port: 443
+  password: d6cbceb1-901e-44e1-b68e-0199063eb35f
+  udp: true
+  skip-cert-verify: true
+  sni: google.com.progt.cf
+- name: DE-081
+  type: trojan
+  server: 146.103.42.112
+  port: 443
+  password: 807248b3ad214e8ce1ace68cb2080851
+  udp: true
+  skip-cert-verify: true
+  sni: cdn-edge-eu-Germany-probe02.cdn-status.info
 - name: DE-082
   type: trojan
-  server: 193.8.124.68
-  port: 443
-  password: AG4yPUSazj57DBFnKG
+  server: m1.mincreaft.com
+  port: 5443
+  password: NxYNjE7a5zyVX9to345Q-_EUZ9WRqoQ6
   udp: true
   skip-cert-verify: true
+  sni: m1.mincreaft.com
 - name: DE-083
   type: trojan
-  server: 193.8.169.74
+  server: 193.8.124.72
   port: 443
-  password: ASoZeIVwzX4w4wxwig
+  password: Tn9ytcFXsOnbUsJYKJ
   udp: true
   skip-cert-verify: true
+  sni: de-2.tr202605.com
 - name: DE-084
   type: trojan
   server: de-2.tr202604.com
@@ -4524,19 +4680,6 @@ proxies:
   skip-cert-verify: true
   sni: de-2.tr202604.com
 - name: DE-085
-  type: vless
-  server: 179.254.166.6
-  port: 443
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: voucherportal.cleanfoodshop.org
-  network: grpc
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-- name: DE-086
   type: trojan
   server: 193.8.124.54
   port: 443
@@ -4544,106 +4687,128 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: de-2.tr202604.com
+- name: DE-086
+  type: trojan
+  server: 193.8.124.68
+  port: 443
+  password: AG4yPUSazj57DBFnKG
+  udp: true
+  skip-cert-verify: true
 - name: DE-087
-  type: trojan
-  server: de-2.tr202605.com
-  port: 443
-  password: Tn9ytcFXsOnbUsJYKJ
-  udp: true
-  skip-cert-verify: true
-- name: DE-088
-  type: trojan
-  server: 193.8.124.72
-  port: 443
-  password: Tn9ytcFXsOnbUsJYKJ
-  udp: true
-  skip-cert-verify: true
-  sni: de-2.tr202605.com
-- name: DE-089
-  type: vless
-  server: voucherportal.cleanfoodshop.org
-  port: 443
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: voucherportal.cleanfoodshop.org
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers: {}
-- name: DE-090
   type: trojan
   server: de-3.tr202605.com
   port: 443
   password: ASoZeIVwzX4w4wxwig
   udp: true
   skip-cert-verify: true
+- name: DE-088
+  type: trojan
+  server: 193.8.169.74
+  port: 443
+  password: ASoZeIVwzX4w4wxwig
+  udp: true
+  skip-cert-verify: true
+- name: DE-089
+  type: trojan
+  server: 193.8.169.93
+  port: 443
+  password: ASoZeIVwzX4w4wxwig
+  udp: true
+  skip-cert-verify: true
+- name: DE-090
+  type: trojan
+  server: de-2.tr202605.com
+  port: 443
+  password: Tn9ytcFXsOnbUsJYKJ
+  udp: true
+  skip-cert-verify: true
 - name: DE-091
   type: vless
-  server: 85.117.240.159
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  server: de.jichang.pp.ua
+  port: 26261
+  uuid: 0a66dfee-7f0c-4a19-b2de-ba632facc32e
   udp: true
   tls: true
   skip-cert-verify: true
   client-fingerprint: chrome
-  servername: 6d0d3ct.se5.h1clayd.shop
+  servername: www.cloudflare.com
   reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
+    public-key: w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg
+    short-id: ''
+  flow: xtls-rprx-vision
 - name: DE-092
-  type: vless
-  server: 216.106.187.170
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  type: ss
+  server: 139.162.177.117
+  port: 8443
+  cipher: xchacha20-ietf-poly1305
+  password: 51orupeuajr3e7jf
   udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: kuruish.org
 - name: DE-093
   type: vless
-  server: ov-germany1.09vpn.com
-  port: 80
-  uuid: 18535741-e8b3-4b43-9348-785b55936751
+  server: 144.31.125.60
+  port: 443
+  uuid: 9015f0bc-2053-4ca1-9b9b-a018b97b32d2
   udp: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-germany1.09vpn.com
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.intel.com
+  reality-opts:
+    public-key: SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8
+    short-id: 85c86a9863
+  flow: xtls-rprx-vision
 - name: DE-094
+  type: ss
+  server: 5.230.172.234
+  port: 2322
+  cipher: 2022-blake3-aes-256-gcm
+  password: 2CI5Yu0jngp2T4Wdyo4M+EnObMJfc83GHyJ0rYCVP5Q=:K3WjJwwzXO89avCJSE0wV71Xkb1rWHNI2iIrE1142FI=
+  udp: true
+- name: DE-095
   type: vless
-  server: r4rer3.iddns.ir
+  server: yutrtgb.localip.ir
   port: 2087
   uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
   udp: true
   tls: true
   skip-cert-verify: true
   client-fingerprint: chrome
-  servername: r4rer3.iddns.ir
+  servername: yutrtgb.localip.ir
+- name: DE-096
+  type: vmess
+  server: 178.105.180.142
+  port: 4443
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: DE-097
+  type: ss
+  server: 139.162.158.227
+  port: 8080
+  cipher: xchacha20-ietf-poly1305
+  password: begdxaan2sdodzio
+  udp: true
 - name: WILD-001
   type: ss
-  server: 188.114.99.137
-  port: 443
+  server: 172.66.42.200
+  port: 8443
   cipher: none
   password: https://t.me/WangCai2🇨🇳
   udp: true
 - name: WILD-002
   type: ss
-  server: 188.114.99.137
-  port: 443
+  server: 172.66.42.200
+  port: 2083
   cipher: none
-  password: 59fc5f8c-5697-4eb8-acf2-8ae363f203a2
+  password: https://t.me/WangCai2🇨🇳
   udp: true
 - name: WILD-003
   type: ss
-  server: 8.6.112.0
-  port: 443
+  server: 104.26.15.21
+  port: 80
   cipher: none
-  password: a491a742-5553-445b-829f-8f6a22921d46
+  password: aaaaaabb-4ddd-4eee-9fff-ffffffffffff
   udp: true
 - name: WILD-004
   type: ss
@@ -4654,17 +4819,17 @@ proxies:
   udp: true
 - name: WILD-005
   type: ss
+  server: 188.114.99.137
+  port: 8443
+  cipher: none
+  password: 59fc5f8c-5697-4eb8-acf2-8ae363f203a2
+  udp: true
+- name: WILD-006
+  type: ss
   server: 162.159.39.33
   port: 443
   cipher: none
   password: 79960b0b-7d31-4263-8915-6511b0e137a8
-  udp: true
-- name: WILD-006
-  type: ss
-  server: 172.66.42.200
-  port: 8443
-  cipher: none
-  password: https://t.me/WangCai2🇨🇳
   udp: true
 - name: WILD-007
   type: ss
@@ -4675,35 +4840,35 @@ proxies:
   udp: true
 - name: WILD-008
   type: ss
-  server: 172.66.42.200
-  port: 2083
+  server: 104.26.14.21
+  port: 80
   cipher: none
-  password: https://t.me/WangCai2🇨🇳
+  password: aaaaaabb-4ddd-4eee-9fff-ffffffffffff
   udp: true
 - name: WILD-009
+  type: ss
+  server: 8.6.112.0
+  port: 443
+  cipher: none
+  password: a491a742-5553-445b-829f-8f6a22921d46
+  udp: true
+- name: WILD-010
   type: ss
   server: 104.18.43.174
   port: 443
   cipher: none
   password: 79960b0b-7d31-4263-8915-6511b0e137a8
   udp: true
-- name: WILD-010
+- name: WILD-011
   type: ss
   server: 188.114.99.137
-  port: 8443
-  cipher: none
-  password: 59fc5f8c-5697-4eb8-acf2-8ae363f203a2
-  udp: true
-- name: WILD-011
-  type: trojan
-  server: visa.com
   port: 443
-  password: MITIVPN
+  cipher: none
+  password: 3e96ef7d-8637-42c2-ac73-75182196e755
   udp: true
-  skip-cert-verify: true
 - name: WILD-012
   type: ss
-  server: 104.26.14.21
+  server: 172.67.73.14
   port: 80
   cipher: none
   password: aaaaaabb-4ddd-4eee-9fff-ffffffffffff
@@ -4713,75 +4878,30 @@ proxies:
   server: 188.114.99.137
   port: 443
   cipher: none
-  password: 3e96ef7d-8637-42c2-ac73-75182196e755
+  password: 59fc5f8c-5697-4eb8-acf2-8ae363f203a2
   udp: true
 - name: WILD-014
   type: ss
-  server: 104.26.15.21
-  port: 80
+  server: 188.114.99.137
+  port: 443
   cipher: none
-  password: aaaaaabb-4ddd-4eee-9fff-ffffffffffff
+  password: https://t.me/WangCai2🇨🇳
   udp: true
 - name: WILD-015
-  type: ss
-  server: 172.67.73.14
-  port: 80
-  cipher: none
-  password: aaaaaabb-4ddd-4eee-9fff-ffffffffffff
-  udp: true
-- name: WILD-016
   type: trojan
   server: 190.93.247.7
   port: 443
   password: NISHIKUITAN111
   udp: true
   skip-cert-verify: true
-- name: WILD-017
-  type: vless
-  server: 188.114.97.6
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: WILD-018
-  type: vless
-  server: 188.114.99.137
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: WILD-019
-  type: vless
-  server: 104.21.0.1
+- name: WILD-016
+  type: trojan
+  server: visa.com
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  password: MITIVPN
   udp: true
-  tls: true
   skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: WILD-020
+- name: WILD-017
   type: trojan
   server: 104.21.13.111
   port: 443
@@ -4794,23 +4914,7 @@ proxies:
     path: /trojan-cf
     headers:
       Host: proxy.csctvawtfagent.com
-- name: WILD-021
-  type: vmess
-  server: chicago-political-hawaii-enjoy.trycloudflare.com
-  port: 443
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: chicago-political-hawaii-enjoy.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-    headers:
-      Host: chicago-political-hawaii-enjoy.trycloudflare.com
-- name: WILD-022
+- name: WILD-018
   type: trojan
   server: 188.114.98.0
   port: 443
@@ -4823,7 +4927,7 @@ proxies:
     path: /trojan-cf
     headers:
       Host: proxy.csctvawtfagent.com
-- name: WILD-023
+- name: WILD-019
   type: trojan
   server: proxy.csctvawtfagent.com
   port: 443
@@ -4836,22 +4940,20 @@ proxies:
     path: /trojan-cf
     headers:
       Host: proxy.csctvawtfagent.com
-- name: WILD-024
-  type: vless
-  server: cf.meiqiu816.top
-  port: 2083
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+- name: WILD-020
+  type: vmess
+  server: 104.21.7.133
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: cf.meiqiu816.top
   network: ws
   ws-opts:
-    path: /cfws
+    path: /ws
     headers:
-      Host: cf.meiqiu816.top
-- name: WILD-025
+      Host: vmess.lbw666.dpdns.org
+- name: WILD-021
   type: vmess
   server: 104.21.80.180
   port: 443
@@ -4867,20 +4969,52 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: WILD-026
-  type: vmess
-  server: 104.21.7.133
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+- name: WILD-022
+  type: vless
+  server: 104.21.0.1
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /ws
+    path: /tyxyws
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: WILD-027
+      Host: jp3.yohototo.top
+- name: WILD-023
+  type: vless
+  server: 104.21.34.106
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: WILD-024
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: WILD-025
   type: vmess
   server: 104.16.0.1
   port: 443
@@ -4896,7 +5030,53 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
+- name: WILD-026
+  type: vmess
+  server: chicago-political-hawaii-enjoy.trycloudflare.com
+  port: 443
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: chicago-political-hawaii-enjoy.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+    headers:
+      Host: chicago-political-hawaii-enjoy.trycloudflare.com
+- name: WILD-027
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
 - name: WILD-028
+  type: vless
+  server: 188.114.97.6
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: WILD-029
   type: vmess
   server: 172.64.147.239
   port: 8443
@@ -4912,7 +5092,7 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: WILD-029
+- name: WILD-030
   type: vmess
   server: 104.24.200.94
   port: 8443
@@ -4928,22 +5108,37 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: WILD-030
+- name: WILD-031
   type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 104.17.70.206
+  port: 8443
+  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: '360'
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
+- name: WILD-032
+  type: vless
+  server: cf.meiqiu816.top
+  port: 2083
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
   udp: true
   tls: true
   skip-cert-verify: true
   client-fingerprint: chrome
-  servername: jp3.yohototo.top
+  servername: cf.meiqiu816.top
   network: ws
   ws-opts:
-    path: tyxyws
+    path: /cfws
     headers:
-      Host: jp3.yohototo.top
-- name: WILD-031
+      Host: cf.meiqiu816.top
+- name: WILD-033
   type: vmess
   server: 104.19.250.20
   port: 8443
@@ -4959,33 +5154,64 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: WILD-032
+- name: WILD-034
   type: vless
-  server: 104.21.34.106
+  server: lay-prairie-corporation-lines.trycloudflare.com
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   udp: true
   tls: true
   skip-cert-verify: true
   client-fingerprint: chrome
-  servername: jp3.yohototo.top
+  servername: lay-prairie-corporation-lines.trycloudflare.com
   network: ws
   ws-opts:
-    path: tyxyws
+    path: /AXiiovrXQp
     headers:
-      Host: jp3.yohototo.top
-- name: WILD-033
+      Host: lay-prairie-corporation-lines.trycloudflare.com
+- name: WILD-035
   type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  server: 172.66.40.229
+  port: 2096
+  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
   udp: true
   tls: true
   skip-cert-verify: true
-  client-fingerprint: '360'
+  client-fingerprint: chrome
   servername: freenettunneling.sahanwickraramasinghe.tech
   network: ws
   ws-opts:
     path: /
     headers:
       Host: freenettunneling.sahanwickraramasinghe.tech
+- name: WILD-036
+  type: vmess
+  server: openai.com
+  port: 443
+  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
+  alterId: 0
+  cipher: aes-128-gcm
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: raising-brunette-pointing-orbit.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
+    headers:
+      Host: raising-brunette-pointing-orbit.trycloudflare.com
+- name: WILD-037
+  type: vless
+  server: 104.19.0.1
+  port: 443
+  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: orc.a56.me
+  network: ws
+  ws-opts:
+    path: /cdnws
+    headers:
+      Host: orc.a56.me
